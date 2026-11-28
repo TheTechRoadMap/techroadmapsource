@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Menu, X } from 'lucide-react';
-import { NavLink, Outlet, useLocation } from 'react-router-dom';
+import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import { Icon } from '../ui/Icon.jsx';
 
 const navigation = [
@@ -118,8 +118,42 @@ export default function Layout() {
         <Outlet />
       </main>
 
-      <footer className="footer">
-        <p>&copy; {year} TechRoadMap. All rights reserved.</p>
+      <footer className="site-footer">
+        <div className="site-footer__inner">
+          <div className="site-footer__brand">
+            <Link className="site-footer__logo" to="/">
+              TechRoadMap
+            </Link>
+            <p>Practical guidance for exploring technology careers and learning paths.</p>
+          </div>
+
+          <nav aria-label="Footer" className="site-footer__links">
+            <div className="site-footer__group">
+              <h2>Explore</h2>
+              <Link to="/roadmaps">Roadmaps</Link>
+              <Link to="/careers">Careers</Link>
+              <Link to="/certifications">Certifications</Link>
+              <Link to="/find-my-path">Find My Path</Link>
+              <Link to="/news">Technology News</Link>
+            </div>
+            <div className="site-footer__group">
+              <h2>About</h2>
+              <Link to="/how-it-works">How TechRoadMap works</Link>
+              <Link to="/about">About &amp; contact</Link>
+            </div>
+            <div className="site-footer__group">
+              <h2>Policies</h2>
+              <Link to="/privacy-policy">Privacy Policy</Link>
+              <Link to="/terms-of-use">Terms of Use</Link>
+              <Link to="/copyright">Copyright &amp; Content</Link>
+            </div>
+          </nav>
+
+          <div className="site-footer__bottom">
+            <p>&copy; {year} TechRoadMap. All rights reserved.</p>
+            <Link to="/about">Contact us</Link>
+          </div>
+        </div>
       </footer>
     </div>
   );

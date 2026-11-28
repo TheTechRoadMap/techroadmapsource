@@ -71,7 +71,7 @@ export const roadmapsData = [
             "title": "Automate the Boring Stuff with Python",
             "author": "Al Sweigart",
             "description": "Essential reading for mastering programming fundamentals.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Automate%20the%20Boring%20Stuff%20with%20Python"
           },
           {
             "type": "video",
@@ -94,7 +94,7 @@ export const roadmapsData = [
             "title": "Grokking Algorithms",
             "author": "Aditya Bhargava",
             "description": "Essential reading for mastering data structures & algorithms.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Grokking%20Algorithms"
           },
           {
             "type": "video",
@@ -117,7 +117,7 @@ export const roadmapsData = [
             "title": "Pro Git (Free Edition)",
             "author": "Scott Chacon & Ben Straub",
             "description": "Essential reading for mastering version control (git).",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Pro%20Git%20(Free%20Edition)"
           },
           {
             "type": "video",
@@ -140,7 +140,7 @@ export const roadmapsData = [
             "title": "SQL in 10 Minutes a Day",
             "author": "Ben Forta",
             "description": "Essential reading for mastering databases.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=SQL%20in%2010%20Minutes%20a%20Day"
           },
           {
             "type": "video",
@@ -163,7 +163,7 @@ export const roadmapsData = [
             "title": "RESTful Web APIs",
             "author": "Leonard Richardson",
             "description": "Essential reading for mastering apis.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=RESTful%20Web%20APIs"
           },
           {
             "type": "video",
@@ -186,7 +186,7 @@ export const roadmapsData = [
             "title": "The Art of Unit Testing",
             "author": "Roy Osherove",
             "description": "Essential reading for mastering testing.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=The%20Art%20of%20Unit%20Testing"
           },
           {
             "type": "video",
@@ -209,7 +209,7 @@ export const roadmapsData = [
             "title": "Learning React (2nd Edition)",
             "author": "Alex Banks",
             "description": "Essential reading for mastering framework specialisation.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Learning%20React%20(2nd%20Edition)"
           },
           {
             "type": "video",
@@ -232,7 +232,7 @@ export const roadmapsData = [
             "title": "Designing Data-Intensive Applications",
             "author": "Martin Kleppmann",
             "description": "Essential reading for mastering system design.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Designing%20Data-Intensive%20Applications"
           },
           {
             "type": "video",
@@ -255,7 +255,7 @@ export const roadmapsData = [
             "title": "Clean Architecture",
             "author": "Robert C. Martin",
             "description": "Essential reading for mastering portfolio.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Clean%20Architecture"
           },
           {
             "type": "video",
@@ -278,7 +278,7 @@ export const roadmapsData = [
             "title": "Cracking the Coding Interview",
             "author": "Gayle Laakmann McDowell",
             "description": "Essential reading for mastering internship preparation.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Cracking%20the%20Coding%20Interview"
           },
           {
             "type": "video",
@@ -317,7 +317,7 @@ export const roadmapsData = [
             "title": "CompTIA A+ Exam Guide",
             "author": "Mike Meyers",
             "description": "Essential reading for mastering computer fundamentals.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=CompTIA%20A%2B%20Exam%20Guide"
           },
           {
             "type": "video",
@@ -340,7 +340,7 @@ export const roadmapsData = [
             "title": "Computer Networking: A Top-Down Approach",
             "author": "Kurose & Ross",
             "description": "Essential reading for mastering networking.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Computer%20Networking%3A%20A%20Top-Down%20Approach"
           },
           {
             "type": "video",
@@ -363,7 +363,7 @@ export const roadmapsData = [
             "title": "The Linux Command Line",
             "author": "William Shotts",
             "description": "Essential reading for mastering linux.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=The%20Linux%20Command%20Line"
           },
           {
             "type": "video",
@@ -386,7 +386,7 @@ export const roadmapsData = [
             "title": "Black Hat Python",
             "author": "Justin Seitz",
             "description": "Essential reading for mastering python.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Black%20Hat%20Python"
           },
           {
             "type": "video",
@@ -409,7 +409,7 @@ export const roadmapsData = [
             "title": "Web Application Hacker Handbook",
             "author": "Dafydd Stuttard",
             "description": "Essential reading for mastering threats & vulnerabilities.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Web%20Application%20Hacker%20Handbook"
           },
           {
             "type": "video",
@@ -432,7 +432,7 @@ export const roadmapsData = [
             "title": "Blue Team Handbook",
             "author": "Don Murdoch",
             "description": "Essential reading for mastering siem & soc operations.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Blue%20Team%20Handbook"
           },
           {
             "type": "video",
@@ -455,7 +455,7 @@ export const roadmapsData = [
             "title": "Incident Response & Computer Forensics",
             "author": "Jason Luttgens",
             "description": "Essential reading for mastering incident response.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Incident%20Response%20%26%20Computer%20Forensics"
           },
           {
             "type": "video",
@@ -478,7 +478,7 @@ export const roadmapsData = [
             "title": "Zero Trust Networks",
             "author": "Evan Gilman",
             "description": "Essential reading for mastering identity & access management.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Zero%20Trust%20Networks"
           },
           {
             "type": "video",
@@ -501,7 +501,7 @@ export const roadmapsData = [
             "title": "AWS Certified Security Guide",
             "author": "Marcelle Lee",
             "description": "Essential reading for mastering cloud security.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=AWS%20Certified%20Security%20Guide"
           },
           {
             "type": "video",
@@ -524,7 +524,7 @@ export const roadmapsData = [
             "title": "CompTIA Security+ Study Guide",
             "author": "David Seidl",
             "description": "Essential reading for mastering security certifications.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=CompTIA%20Security%2B%20Study%20Guide"
           },
           {
             "type": "video",
@@ -563,7 +563,7 @@ export const roadmapsData = [
             "title": "Linux Administration Handbook",
             "author": "Evi Nemeth",
             "description": "Essential reading for mastering linux fundamentals.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Linux%20Administration%20Handbook"
           },
           {
             "type": "video",
@@ -586,7 +586,7 @@ export const roadmapsData = [
             "title": "Cloud Networking",
             "author": "Dinesh Dutt",
             "description": "Essential reading for mastering networking.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Cloud%20Networking"
           },
           {
             "type": "video",
@@ -609,7 +609,7 @@ export const roadmapsData = [
             "title": "AWS Certified Solutions Architect",
             "author": "Joe Baron",
             "description": "Essential reading for mastering cloud basics.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=AWS%20Certified%20Solutions%20Architect"
           },
           {
             "type": "video",
@@ -632,7 +632,7 @@ export const roadmapsData = [
             "title": "Python for Sysadmins",
             "author": "Noah Gift",
             "description": "Essential reading for mastering scripting (python/bash).",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Python%20for%20Sysadmins"
           },
           {
             "type": "video",
@@ -655,7 +655,7 @@ export const roadmapsData = [
             "title": "Terraform Up & Running",
             "author": "Yevgeniy Brikman",
             "description": "Essential reading for mastering infrastructure as code.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Terraform%20Up%20%26%20Running"
           },
           {
             "type": "video",
@@ -678,7 +678,7 @@ export const roadmapsData = [
             "title": "Docker Deep Dive",
             "author": "Nigel Poulton",
             "description": "Essential reading for mastering containers (docker).",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Docker%20Deep%20Dive"
           },
           {
             "type": "video",
@@ -701,7 +701,7 @@ export const roadmapsData = [
             "title": "Kubernetes Up & Running",
             "author": "Brendan Burns",
             "description": "Essential reading for mastering orchestration (kubernetes).",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Kubernetes%20Up%20%26%20Running"
           },
           {
             "type": "video",
@@ -724,7 +724,7 @@ export const roadmapsData = [
             "title": "Continuous Delivery",
             "author": "Jez Humble",
             "description": "Essential reading for mastering ci/cd pipelines.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Continuous%20Delivery"
           },
           {
             "type": "video",
@@ -747,7 +747,7 @@ export const roadmapsData = [
             "title": "Prometheus Up & Running",
             "author": "Brian Brazil",
             "description": "Essential reading for mastering monitoring & logs.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Prometheus%20Up%20%26%20Running"
           },
           {
             "type": "video",
@@ -770,7 +770,7 @@ export const roadmapsData = [
             "title": "Cloud FinOps",
             "author": "J.R. Storment",
             "description": "Essential reading for mastering cloud architecture & finops.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Cloud%20FinOps"
           },
           {
             "type": "video",
@@ -809,7 +809,7 @@ export const roadmapsData = [
             "title": "Naked Statistics",
             "author": "Charles Wheelan",
             "description": "Essential reading for mastering statistics fundamentals.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Naked%20Statistics"
           },
           {
             "type": "video",
@@ -832,7 +832,7 @@ export const roadmapsData = [
             "title": "Excel Bible",
             "author": "Michael Alexander",
             "description": "Essential reading for mastering excel & spreadsheets.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Excel%20Bible"
           },
           {
             "type": "video",
@@ -855,7 +855,7 @@ export const roadmapsData = [
             "title": "SQL for Data Analysis",
             "author": "Cathy Tanimura",
             "description": "Essential reading for mastering sql.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=SQL%20for%20Data%20Analysis"
           },
           {
             "type": "video",
@@ -878,7 +878,7 @@ export const roadmapsData = [
             "title": "Python for Data Analysis",
             "author": "Wes McKinney",
             "description": "Essential reading for mastering python for data.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Python%20for%20Data%20Analysis"
           },
           {
             "type": "video",
@@ -901,7 +901,7 @@ export const roadmapsData = [
             "title": "Storytelling with Data",
             "author": "Cole Nussbaumer Knaflic",
             "description": "Essential reading for mastering data visualisation.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Storytelling%20with%20Data"
           },
           {
             "type": "video",
@@ -924,7 +924,7 @@ export const roadmapsData = [
             "title": "Supercharging Power BI",
             "author": "Matt Allington",
             "description": "Essential reading for mastering power bi & tableau.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Supercharging%20Power%20BI"
           },
           {
             "type": "video",
@@ -947,7 +947,7 @@ export const roadmapsData = [
             "title": "Bad Data Handbook",
             "author": "Q. Ethan McCallum",
             "description": "Essential reading for mastering data cleaning.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Bad%20Data%20Handbook"
           },
           {
             "type": "video",
@@ -970,7 +970,7 @@ export const roadmapsData = [
             "title": "Practical Statistics for Data Scientists",
             "author": "Peter Bruce",
             "description": "Essential reading for mastering exploratory data analysis.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Practical%20Statistics%20for%20Data%20Scientists"
           },
           {
             "type": "video",
@@ -993,7 +993,7 @@ export const roadmapsData = [
             "title": "Trustworthy Online Experiments",
             "author": "Ron Kohavi",
             "description": "Essential reading for mastering a/b testing & metrics.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Trustworthy%20Online%20Experiments"
           },
           {
             "type": "video",
@@ -1016,7 +1016,7 @@ export const roadmapsData = [
             "title": "Analytical Skills for AI",
             "author": "Daniel Vaughan",
             "description": "Essential reading for mastering portfolio & reporting.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Analytical%20Skills%20for%20AI"
           },
           {
             "type": "video",
@@ -1055,7 +1055,7 @@ export const roadmapsData = [
             "title": "Mathematics for Machine Learning",
             "author": "Marc Deisenroth",
             "description": "Essential reading for mastering maths & statistics.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Mathematics%20for%20Machine%20Learning"
           },
           {
             "type": "video",
@@ -1078,7 +1078,7 @@ export const roadmapsData = [
             "title": "Python Data Science Handbook",
             "author": "Jake VanderPlas",
             "description": "Essential reading for mastering python.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Python%20Data%20Science%20Handbook"
           },
           {
             "type": "video",
@@ -1101,7 +1101,7 @@ export const roadmapsData = [
             "title": "Feature Engineering for ML",
             "author": "Alice Zheng",
             "description": "Essential reading for mastering data wrangling.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Feature%20Engineering%20for%20ML"
           },
           {
             "type": "video",
@@ -1124,7 +1124,7 @@ export const roadmapsData = [
             "title": "Hands-On Machine Learning",
             "author": "AurÃ©lien GÃ©ron",
             "description": "Essential reading for mastering machine learning basics.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Hands-On%20Machine%20Learning"
           },
           {
             "type": "video",
@@ -1147,7 +1147,7 @@ export const roadmapsData = [
             "title": "Evaluating Machine Learning Models",
             "author": "Alice Zheng",
             "description": "Essential reading for mastering model evaluation.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Evaluating%20Machine%20Learning%20Models"
           },
           {
             "type": "video",
@@ -1170,7 +1170,7 @@ export const roadmapsData = [
             "title": "Deep Learning with Python",
             "author": "FranÃ§ois Chollet",
             "description": "Essential reading for mastering deep learning.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Deep%20Learning%20with%20Python"
           },
           {
             "type": "video",
@@ -1193,7 +1193,7 @@ export const roadmapsData = [
             "title": "NLP with Transformers",
             "author": "Lewis Tunstall",
             "description": "Essential reading for mastering nlp & computer vision.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=NLP%20with%20Transformers"
           },
           {
             "type": "video",
@@ -1216,7 +1216,7 @@ export const roadmapsData = [
             "title": "Designing Machine Learning Systems",
             "author": "Chip Huyen",
             "description": "Essential reading for mastering mlops & model deployment.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Designing%20Machine%20Learning%20Systems"
           },
           {
             "type": "video",
@@ -1239,7 +1239,7 @@ export const roadmapsData = [
             "title": "Learning Spark",
             "author": "Jules Damji",
             "description": "Essential reading for mastering big data (spark).",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Learning%20Spark"
           },
           {
             "type": "video",
@@ -1262,7 +1262,7 @@ export const roadmapsData = [
             "title": "Approaching Machine Learning",
             "author": "Abhishek Thakur",
             "description": "Essential reading for mastering kaggle & portfolio.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Approaching%20Machine%20Learning"
           },
           {
             "type": "video",
@@ -1301,7 +1301,7 @@ export const roadmapsData = [
             "title": "CompTIA A+ Guide",
             "author": "Mike Meyers",
             "description": "Essential reading for mastering computer fundamentals.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=CompTIA%20A%2B%20Guide"
           },
           {
             "type": "video",
@@ -1324,7 +1324,7 @@ export const roadmapsData = [
             "title": "CCNA 200-301 Official Cert Guide",
             "author": "Wendell Odom",
             "description": "Essential reading for mastering networking basics.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=CCNA%20200-301%20Official%20Cert%20Guide"
           },
           {
             "type": "video",
@@ -1347,7 +1347,7 @@ export const roadmapsData = [
             "title": "Cisco Networks",
             "author": "Chris Carthern",
             "description": "Essential reading for mastering routing & switching.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Cisco%20Networks"
           },
           {
             "type": "video",
@@ -1370,7 +1370,7 @@ export const roadmapsData = [
             "title": "Linux Network Administrator Guide",
             "author": "Olaf Kirch",
             "description": "Essential reading for mastering linux networking.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Linux%20Network%20Administrator%20Guide"
           },
           {
             "type": "video",
@@ -1393,7 +1393,7 @@ export const roadmapsData = [
             "title": "Network Security Essentials",
             "author": "William Stallings",
             "description": "Essential reading for mastering network security.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Network%20Security%20Essentials"
           },
           {
             "type": "video",
@@ -1416,7 +1416,7 @@ export const roadmapsData = [
             "title": "CWNA Wireless Admin",
             "author": "David Coleman",
             "description": "Essential reading for mastering wireless networking.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=CWNA%20Wireless%20Admin"
           },
           {
             "type": "video",
@@ -1439,7 +1439,7 @@ export const roadmapsData = [
             "title": "Network Programmability",
             "author": "Jason Edelman",
             "description": "Essential reading for mastering network automation.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Network%20Programmability"
           },
           {
             "type": "video",
@@ -1462,7 +1462,7 @@ export const roadmapsData = [
             "title": "SD-WAN Architecture",
             "author": "Cisco Systems",
             "description": "Essential reading for mastering sd-wan & cloud.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=SD-WAN%20Architecture"
           },
           {
             "type": "video",
@@ -1485,7 +1485,7 @@ export const roadmapsData = [
             "title": "Practical Packet Analysis",
             "author": "Chris Sanders",
             "description": "Essential reading for mastering network monitoring.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Practical%20Packet%20Analysis"
           },
           {
             "type": "video",
@@ -1508,7 +1508,7 @@ export const roadmapsData = [
             "title": "31 Days Before Your CCNA Exam",
             "author": "Allan Johnson",
             "description": "Essential reading for mastering ccna cert & labs.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=31%20Days%20Before%20Your%20CCNA%20Exam"
           },
           {
             "type": "video",
@@ -1547,7 +1547,7 @@ export const roadmapsData = [
             "title": "SQL in 10 Minutes",
             "author": "Ben Forta",
             "description": "Essential reading for mastering sql fundamentals.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=SQL%20in%2010%20Minutes"
           },
           {
             "type": "video",
@@ -1570,7 +1570,7 @@ export const roadmapsData = [
             "title": "Database System Concepts",
             "author": "Abraham Silberschatz",
             "description": "Essential reading for mastering relational design.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Database%20System%20Concepts"
           },
           {
             "type": "video",
@@ -1593,7 +1593,7 @@ export const roadmapsData = [
             "title": "Linux Administration",
             "author": "Evi Nemeth",
             "description": "Essential reading for mastering linux administration.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Linux%20Administration"
           },
           {
             "type": "video",
@@ -1616,7 +1616,7 @@ export const roadmapsData = [
             "title": "PostgreSQL Administration",
             "author": "Simon Riggs",
             "description": "Essential reading for mastering database administration.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=PostgreSQL%20Administration"
           },
           {
             "type": "video",
@@ -1639,7 +1639,7 @@ export const roadmapsData = [
             "title": "Database Performance Tuning",
             "author": "Guy Harrison",
             "description": "Essential reading for mastering query performance tuning.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Database%20Performance%20Tuning"
           },
           {
             "type": "video",
@@ -1662,7 +1662,7 @@ export const roadmapsData = [
             "title": "Database Backup & Recovery",
             "author": "Sam Alapati",
             "description": "Essential reading for mastering backup & disaster recovery.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Database%20Backup%20%26%20Recovery"
           },
           {
             "type": "video",
@@ -1685,7 +1685,7 @@ export const roadmapsData = [
             "title": "High Availability MySQL",
             "author": "Charles Bell",
             "description": "Essential reading for mastering high availability & clustering.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=High%20Availability%20MySQL"
           },
           {
             "type": "video",
@@ -1708,7 +1708,7 @@ export const roadmapsData = [
             "title": "MongoDB Applied Design Patterns",
             "author": "Rick Copeland",
             "description": "Essential reading for mastering nosql databases.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=MongoDB%20Applied%20Design%20Patterns"
           },
           {
             "type": "video",
@@ -1731,7 +1731,7 @@ export const roadmapsData = [
             "title": "Cloud Database Design",
             "author": "Gopalakrishnan",
             "description": "Essential reading for mastering cloud databases.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Cloud%20Database%20Design"
           },
           {
             "type": "video",
@@ -1754,15 +1754,15 @@ export const roadmapsData = [
             "title": "Automating Database Admin",
             "author": "Rajesh Kumar",
             "description": "Essential reading for mastering dba automation & security.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Automating%20Database%20Admin"
           },
           {
             "type": "video",
             "label": "ðŸŽ¥ YouTube Video",
-            "title": "DBA Automation Course",
+            "title": "DBA and SQL Automation Tutorials",
             "channel": "NetworkChuck",
             "duration": "Comprehensive Tutorial",
-            "url": "https://www.youtube.com/watch?v=m4-HM_HHiV4"
+            "url": "https://www.youtube.com/@NetworkChuck"
           }
         ]
       }
@@ -1793,7 +1793,7 @@ export const roadmapsData = [
             "title": "CompTIA A+ Exam Guide",
             "author": "Mike Meyers",
             "description": "Essential reading for mastering computer fundamentals.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=CompTIA%20A%2B%20Exam%20Guide"
           },
           {
             "type": "video",
@@ -1816,7 +1816,7 @@ export const roadmapsData = [
             "title": "Windows 11 Inside Out",
             "author": "Ed Bott",
             "description": "Essential reading for mastering operating systems.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Windows%2011%20Inside%20Out"
           },
           {
             "type": "video",
@@ -1839,7 +1839,7 @@ export const roadmapsData = [
             "title": "Network+ Study Guide",
             "author": "Todd Lammle",
             "description": "Essential reading for mastering networking basics.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Network%2B%20Study%20Guide"
           },
           {
             "type": "video",
@@ -1862,7 +1862,7 @@ export const roadmapsData = [
             "title": "Upgrading and Repairing PCs",
             "author": "Scott Mueller",
             "description": "Essential reading for mastering hardware & peripherals.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Upgrading%20and%20Repairing%20PCs"
           },
           {
             "type": "video",
@@ -1885,7 +1885,7 @@ export const roadmapsData = [
             "title": "Active Directory Administration",
             "author": "Ian Wace",
             "description": "Essential reading for mastering active directory & m365.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Active%20Directory%20Administration"
           },
           {
             "type": "video",
@@ -1908,7 +1908,7 @@ export const roadmapsData = [
             "title": "IT Help Desk Handbook",
             "author": "J.R. Smith",
             "description": "Essential reading for mastering ticketing systems & help desk.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=IT%20Help%20Desk%20Handbook"
           },
           {
             "type": "video",
@@ -1931,7 +1931,7 @@ export const roadmapsData = [
             "title": "Remote IT Support",
             "author": "David Johnson",
             "description": "Essential reading for mastering remote support & tools.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Remote%20IT%20Support"
           },
           {
             "type": "video",
@@ -1954,7 +1954,7 @@ export const roadmapsData = [
             "title": "Cybersecurity for End Users",
             "author": "Ernie Hayden",
             "description": "Essential reading for mastering it security awareness.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Cybersecurity%20for%20End%20Users"
           },
           {
             "type": "video",
@@ -1977,7 +1977,7 @@ export const roadmapsData = [
             "title": "MDM for Enterprise",
             "author": "Paul Harrison",
             "description": "Essential reading for mastering mobile device management.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=MDM%20for%20Enterprise"
           },
           {
             "type": "video",
@@ -2000,7 +2000,7 @@ export const roadmapsData = [
             "title": "ITIL 4 Foundation",
             "author": "Axelos",
             "description": "Essential reading for mastering itil & customer service.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=ITIL%204%20Foundation"
           },
           {
             "type": "video",
@@ -2039,7 +2039,7 @@ export const roadmapsData = [
             "title": "Atomic Kotlin",
             "author": "Bruce Eckel",
             "description": "Essential reading for mastering programming fundamentals.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Atomic%20Kotlin"
           },
           {
             "type": "video",
@@ -2062,7 +2062,7 @@ export const roadmapsData = [
             "title": "Flutter Complete Reference",
             "author": "Alberto Miola",
             "description": "Essential reading for mastering mobile ui basics.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Flutter%20Complete%20Reference"
           },
           {
             "type": "video",
@@ -2085,7 +2085,7 @@ export const roadmapsData = [
             "title": "Mobile API Design",
             "author": "Maximiliano Firtman",
             "description": "Essential reading for mastering apis & networking.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Mobile%20API%20Design"
           },
           {
             "type": "video",
@@ -2108,7 +2108,7 @@ export const roadmapsData = [
             "title": "Flutter State Management",
             "author": "Mauricio Pastorini",
             "description": "Essential reading for mastering state management.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Flutter%20State%20Management"
           },
           {
             "type": "video",
@@ -2131,7 +2131,7 @@ export const roadmapsData = [
             "title": "Mobile Data Persistence",
             "author": "Alex Attard",
             "description": "Essential reading for mastering local storage & databases.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Mobile%20Data%20Persistence"
           },
           {
             "type": "video",
@@ -2154,7 +2154,7 @@ export const roadmapsData = [
             "title": "Native Mobile Features",
             "author": "John Horton",
             "description": "Essential reading for mastering native device features.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Native%20Mobile%20Features"
           },
           {
             "type": "video",
@@ -2177,7 +2177,7 @@ export const roadmapsData = [
             "title": "Firebase for Mobile",
             "author": "Robin Wieruch",
             "description": "Essential reading for mastering firebase integration.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Firebase%20for%20Mobile"
           },
           {
             "type": "video",
@@ -2200,7 +2200,7 @@ export const roadmapsData = [
             "title": "Mobile Testing Guide",
             "author": "Lars Vogel",
             "description": "Essential reading for mastering testing & ci/cd.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Mobile%20Testing%20Guide"
           },
           {
             "type": "video",
@@ -2223,7 +2223,7 @@ export const roadmapsData = [
             "title": "App Store Publishing Guide",
             "author": "Steve Hannah",
             "description": "Essential reading for mastering app store deployment.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=App%20Store%20Publishing%20Guide"
           },
           {
             "type": "video",
@@ -2246,7 +2246,7 @@ export const roadmapsData = [
             "title": "Optimizing Mobile Apps",
             "author": "Doug Sillars",
             "description": "Essential reading for mastering mobile performance.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Optimizing%20Mobile%20Apps"
           },
           {
             "type": "video",
@@ -2285,7 +2285,7 @@ export const roadmapsData = [
             "title": "Players Guide to C#",
             "author": "RB Whitaker",
             "description": "Essential reading for mastering programming fundamentals.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Players%20Guide%20to%20C%23"
           },
           {
             "type": "video",
@@ -2308,7 +2308,7 @@ export const roadmapsData = [
             "title": "Essential Mathematics for Games",
             "author": "Eric Lengyel",
             "description": "Essential reading for mastering maths for games.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Essential%20Mathematics%20for%20Games"
           },
           {
             "type": "video",
@@ -2331,7 +2331,7 @@ export const roadmapsData = [
             "title": "Unity in Action",
             "author": "Joseph Hocking",
             "description": "Essential reading for mastering game engine (unity/unreal).",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Unity%20in%20Action"
           },
           {
             "type": "video",
@@ -2354,7 +2354,7 @@ export const roadmapsData = [
             "title": "Game Physics Cookbook",
             "author": "Gabor Szauer",
             "description": "Essential reading for mastering game physics & collisions.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Game%20Physics%20Cookbook"
           },
           {
             "type": "video",
@@ -2377,15 +2377,15 @@ export const roadmapsData = [
             "title": "Designing Game UI",
             "author": "David Candland",
             "description": "Essential reading for mastering game ui & hud.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Designing%20Game%20UI"
           },
           {
             "type": "video",
             "label": "ðŸŽ¥ YouTube Video",
-            "title": "Unity UI Tutorial",
-            "channel": "Brackeys",
+            "title": "Unity UI and Interface Tutorials",
+            "channel": "Unity",
             "duration": "Comprehensive Tutorial",
-            "url": "https://www.youtube.com/watch?v=TAGzxRMloyU"
+            "url": "https://www.youtube.com/@unity"
           }
         ]
       },
@@ -2400,7 +2400,7 @@ export const roadmapsData = [
             "title": "Game Audio Programming",
             "author": "Guy Somberg",
             "description": "Essential reading for mastering animation & audio.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Game%20Audio%20Programming"
           },
           {
             "type": "video",
@@ -2423,7 +2423,7 @@ export const roadmapsData = [
             "title": "Artificial Intelligence for Games",
             "author": "Ian Millington",
             "description": "Essential reading for mastering game ai & pathfinding.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Artificial%20Intelligence%20for%20Games"
           },
           {
             "type": "video",
@@ -2446,7 +2446,7 @@ export const roadmapsData = [
             "title": "Multiplayer Game Programming",
             "author": "Joshua Glazer",
             "description": "Essential reading for mastering multiplayer networking.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Multiplayer%20Game%20Programming"
           },
           {
             "type": "video",
@@ -2469,7 +2469,7 @@ export const roadmapsData = [
             "title": "Unity Shader Graph",
             "author": "Daniel Ilett",
             "description": "Essential reading for mastering shaders & graphics.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Unity%20Shader%20Graph"
           },
           {
             "type": "video",
@@ -2492,7 +2492,7 @@ export const roadmapsData = [
             "title": "Game Architecture",
             "author": "Robert Nystrom",
             "description": "Essential reading for mastering game build & steam release.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Game%20Architecture"
           },
           {
             "type": "video",
@@ -2531,7 +2531,7 @@ export const roadmapsData = [
             "title": "The Linux Command Line",
             "author": "William Shotts",
             "description": "Essential reading for mastering linux fundamentals.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=The%20Linux%20Command%20Line"
           },
           {
             "type": "video",
@@ -2554,7 +2554,7 @@ export const roadmapsData = [
             "title": "Windows Server 2022 Inside Out",
             "author": "Orin Thomas",
             "description": "Essential reading for mastering windows server.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Windows%20Server%202022%20Inside%20Out"
           },
           {
             "type": "video",
@@ -2577,15 +2577,15 @@ export const roadmapsData = [
             "title": "Active Directory Administration",
             "author": "Ian Wace",
             "description": "Essential reading for mastering active directory & dns.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Active%20Directory%20Administration"
           },
           {
             "type": "video",
             "label": "ðŸŽ¥ YouTube Video",
-            "title": "Active Directory Course",
+            "title": "Active Directory Tutorials",
             "channel": "NetworkChuck",
             "duration": "Comprehensive Tutorial",
-            "url": "https://www.youtube.com/watch?v=zJg13bQ5bvo"
+            "url": "https://www.youtube.com/@NetworkChuck"
           }
         ]
       },
@@ -2600,7 +2600,7 @@ export const roadmapsData = [
             "title": "Learn PowerShell in a Month of Lunches",
             "author": "Don Jones",
             "description": "Essential reading for mastering scripting (powershell/bash).",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Learn%20PowerShell%20in%20a%20Month%20of%20Lunches"
           },
           {
             "type": "video",
@@ -2623,7 +2623,7 @@ export const roadmapsData = [
             "title": "Mastering VMware vSphere",
             "author": "Nick Marshall",
             "description": "Essential reading for mastering virtualisation.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Mastering%20VMware%20vSphere"
           },
           {
             "type": "video",
@@ -2646,7 +2646,7 @@ export const roadmapsData = [
             "title": "Veeam Backup Guide",
             "author": "Veeam",
             "description": "Essential reading for mastering backup & disaster recovery.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Veeam%20Backup%20Guide"
           },
           {
             "type": "video",
@@ -2669,7 +2669,7 @@ export const roadmapsData = [
             "title": "Storage Area Networks",
             "author": "Jon Tate",
             "description": "Essential reading for mastering storage management.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Storage%20Area%20Networks"
           },
           {
             "type": "video",
@@ -2692,7 +2692,7 @@ export const roadmapsData = [
             "title": "Nginx HTTP Server",
             "author": "Clement Nedelcu",
             "description": "Essential reading for mastering network services.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Nginx%20HTTP%20Server"
           },
           {
             "type": "video",
@@ -2715,7 +2715,7 @@ export const roadmapsData = [
             "title": "Linux Security Hardening",
             "author": "Sameer Tyagi",
             "description": "Essential reading for mastering security hardening.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Linux%20Security%20Hardening"
           },
           {
             "type": "video",
@@ -2738,7 +2738,7 @@ export const roadmapsData = [
             "title": "Monitoring with Zabbix",
             "author": "Rihards Olups",
             "description": "Essential reading for mastering monitoring & syslog.",
-            "url": "https://www.amazon.com/"
+            "url": "https://books.google.com/books?q=Monitoring%20with%20Zabbix"
           },
           {
             "type": "video",

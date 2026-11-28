@@ -364,8 +364,8 @@ export const roadmaps = [
     ],
     // Books
     books: [
-      { label: 'Swift Programming: The Big Nerd Ranch Guide', href: 'https://www.bignerdranch.com/books/swift-programming/' },
-      { label: 'Android Programming: The Big Nerd Ranch Guide', href: 'https://www.bignerdranch.com/books/android-programming/' },
+      { label: 'Swift Programming: The Big Nerd Ranch Guide', href: 'https://developer.apple.com/swift/resources/' },
+      { label: 'Android Programming: The Big Nerd Ranch Guide', href: 'https://developer.android.com/courses' },
       { label: 'App Store Optimization (ASO) Strategy', href: 'https://aso-book.com/' },
     ],
     // Skills
@@ -836,7 +836,7 @@ export const roadmaps = [
     books: [
       { label: 'CompTIA Network+ Certification All-in-One Exam Guide', href: 'https://www.mheducation.com/highered/product/comptia-network-certification-all-one-exam-guide-eighth-edition-exam-n10-008-meyers/9781264269051.html' },
       { label: 'Networking for Dummies', href: 'https://www.wiley.com/en-us/Networking+For+Dummies%2C+12th+Edition-p-9781119648994' },
-      { label: 'The Practice of System and Network Administration', href: 'https://the-practice-of-sysadmin.com/' },
+      { label: 'The Practice of System and Network Administration', href: 'https://www.oreilly.com/library/view/the-practice-of/9780137498200/' },
     ],
     // Skills
     skills: [
@@ -898,7 +898,7 @@ export const roadmaps = [
     // Books
     books: [
       { label: 'CompTIA A+ Certification All-in-One Exam Guide', href: 'https://www.mheducation.com/highered/product/comptia-certification-all-one-exam-guide-eleventh-edition-exams-220-1101-220-1102-meyers-jernigan/9781264285761.html' },
-      { label: 'The Practice of System and Network Administration', href: 'https://the-practice-of-sysadmin.com/' },
+      { label: 'The Practice of System and Network Administration', href: 'https://www.oreilly.com/library/view/the-practice-of/9780137498200/' },
       { label: 'The IT Support Handbook by Allan Irvine', href: 'https://www.apress.com/gp/book/9781484255155' },
     ],
     // Skills
@@ -1107,7 +1107,7 @@ export const roadmaps = [
     books: [
       { label: 'Designing Data-Intensive Applications by Martin Kleppmann', href: 'https://dataintensive.net/' },
       { label: 'The Data Warehouse Toolkit by Ralph Kimball', href: 'https://www.wiley.com/en-us/The+Data+Warehouse+Toolkit%3A+The+Definitive+Guide+to+Dimensional+Modeling%2C+3rd+Edition-p-9781118530801' },
-      { label: 'Streaming Systems by Tyler Akidau', href: 'https://streamingbook.net/' },
+      { label: 'Streaming Systems by Tyler Akidau', href: 'https://www.manning.com/books/streaming-systems' },
     ],
     // Skills
     skills: [
@@ -1122,7 +1122,7 @@ export const roadmaps = [
     // Certifications
     certifications: [
       { label: 'Google Cloud Data Engineering Professional Certificate', href: 'https://cloud.google.com/certification/data-engineer' },
-      { label: 'AWS Certified Data Analytics - Specialty', href: 'https://aws.amazon.com/certification/certified-data-analytics-specialty/' },
+      { label: 'AWS Certified Data Engineer - Associate', href: 'https://aws.amazon.com/certification/certified-data-engineer-associate/' },
       { label: 'Azure Data Engineer Associate', href: 'https://docs.microsoft.com/en-us/certification/azure-data-engineer/' },
       { label: 'Databricks Certified Data Engineer Associate', href: 'https://databricks.com/learn/certification/data-engineer-associate' },
     ],
@@ -1191,7 +1191,7 @@ export const roadmaps = [
     // Certifications
     certifications: [
       { label: 'Google Professional Machine Learning Engineer', href: 'https://cloud.google.com/learn/certification/machine-learning-engineer' },
-      { label: 'AWS Certified Machine Learning - Specialty', href: 'https://aws.amazon.com/certification/certified-machine-learning-specialty/' },
+      { label: 'AWS Certified Machine Learning Engineer - Associate', href: 'https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/' },
       { label: 'TensorFlow Developer Certificate (Retired - Now Google ML)', href: 'https://www.tensorflow.org/certificate' },
     ],
     // Projects
@@ -1259,7 +1259,7 @@ export const roadmaps = [
     certifications: [
       { label: 'Microsoft Certified: Azure AI Engineer Associate', href: 'https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/' },
       { label: 'NVIDIA Deep Learning Institute Certifications', href: 'https://www.nvidia.com/en-us/training/' },
-      { label: 'AWS Certified Machine Learning - Specialty', href: 'https://aws.amazon.com/certification/certified-machine-learning-specialty/' },
+      { label: 'AWS Certified Machine Learning Engineer - Associate', href: 'https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/' },
     ],
     // Projects
     projects: [

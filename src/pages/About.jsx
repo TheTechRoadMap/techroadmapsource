@@ -162,14 +162,14 @@ export default function About() {
                 <span className={`role-tag role-tag--${member.accent}`}>{member.role}</span>
               </div>
               <p>{member.description}</p>
-              {member.contactEmail ? (
+              {/* {member.contactEmail ? (
                 <ul className="contact-list">
                   <li>
                     <span className="contact-label">Email</span>
                     <a href={`mailto:${member.contactEmail}`}>{member.contactEmail}</a>
                   </li>
                 </ul>
-              ) : null}
+              ) : null} */}
               <div className="team-social">
                 {member.links.map((link) => (
                   <a

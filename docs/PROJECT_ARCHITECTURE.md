@@ -2,7 +2,11 @@
 
 ## Application shell and routing
 
-The application is a Vite-built React single-page application. `src/main.jsx` mounts `src/app/App.jsx`, which uses React Router and lazy-loads route pages inside `Layout`. Main routes cover home, roadmaps and details, careers and details, Find My Path, certifications, news, about, and not-found handling.
+The application is a Vite-built React single-page application. `src/main.jsx` mounts `src/app/App.jsx`, which uses React Router and lazy-loads route pages inside `Layout`. Main routes cover home, roadmaps and details, careers and details, Find My Path, certifications, news, about, the information pages (`/how-it-works`, `/privacy-policy`, `/terms-of-use`, and `/copyright`), and not-found handling.
+
+`Layout` provides the shared responsive footer with Explore, About, and Policies link groups. Its Contact us link leads to `/about`, which contains the team's contact information. `src/pages/InfoPage.jsx` renders the How It Works guide and policy/content notices for their respective routes.
+
+The policy pages and pre-launch review points are documented in [Legal notices](./LEGAL_NOTICES.md).
 
 ## Data and shared components
 
@@ -17,11 +21,11 @@ The application is a Vite-built React single-page application. `src/main.jsx` mo
 
 ## Persistence
 
-Browser `localStorage` stores the selected theme, roadmap completion state, Find My Path answers, and saved careers. There is no backend, database, or account system.
+Browser `localStorage` stores the selected theme, roadmap completion state, completed catalog items, completed Find My Path answers, saved careers, and a short-lived live-news cache. This information is not account-synced. There is no backend, database, or account system in the application.
 
 ## External services and links
 
-The news data layer (`src/data/techNews.js`) fetches stories from the public Hacker News Firebase API and has local/fallback content. Certification, learning, video, and roadmap resource links navigate to external provider or resource sites; they are not proxied by the application.
+The news data layer (`src/data/techNews.js`) fetches stories from the public Hacker News Firebase API and has local/fallback content. The site also loads fonts from Google Fonts and news images from Unsplash. Certification, learning, video, and roadmap resource links navigate to external provider or resource sites; they are not proxied by the application.
 
 ## Tooling
 

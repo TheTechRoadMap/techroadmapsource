@@ -14,6 +14,7 @@ const CertificationsPage = lazy(() => import('../pages/CertificationsPage.jsx'))
 const CertificationDetailPage = lazy(() => import('../pages/CertificationDetailPage.jsx'));
 const FindPathPage = lazy(() => import('../pages/FindPathPage.jsx'));
 const Home = lazy(() => import('../pages/Home.jsx'));
+const InfoPage = lazy(() => import('../pages/InfoPage.jsx'));
 const NewsPage = lazy(() => import('../pages/NewsPage.jsx'));
 const NotFound = lazy(() => import('../pages/NotFound.jsx'));
 const RoadmapDetailView = lazy(() => import('../pages/RoadmapDetailView.jsx'));
@@ -50,6 +51,10 @@ export default function App() {
             <Route element={<CareersPage />} path="careers" />
             <Route element={<CareerDetailView />} path="careers/:id" />
             <Route element={<About />} path="about" />
+            <Route element={<InfoPage page="how-it-works" />} path="how-it-works" />
+            <Route element={<InfoPage page="privacy-policy" />} path="privacy-policy" />
+            <Route element={<InfoPage page="terms-of-use" />} path="terms-of-use" />
+            <Route element={<InfoPage page="copyright" />} path="copyright" />
             <Route element={<FindPathPage />} path="find-my-path" />
             <Route element={<CertificationsPage />} path="certifications" />
             <Route element={<CertificationDetailPage />} path="certifications/:id" />

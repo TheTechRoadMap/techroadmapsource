@@ -656,7 +656,7 @@ export const languages = [
       { title: 'Angular Developer', description: 'Build robust, scalable enterprise web applications.' },
     ],
     certifications: [
-      { label: 'Angular Core Certification', href: 'https://angular-training.com/angular-certification/' },
+      { label: 'Angular Core Certification', href: 'https://angular.dev/' },
     ],
     courses: [
       { label: 'Angular - The Complete Guide (Udemy)', href: 'https://www.udemy.com/course/the-complete-guide-to-angular-2/' },
@@ -809,7 +809,7 @@ export const languages = [
     courses: [
       { label: 'Laravel from Scratch (Laracasts)', href: 'https://laracasts.com/series/laravel-8-from-scratch' },
       { label: 'Laravel Masterclass (Udemy)', href: 'https://www.udemy.com/course/laravel-6-php-framework-for-beginners-to-pro/' },
-      { label: 'Laravel Bootcamp', href: 'https://bootcamp.laravel.com/' },
+      { label: 'Laravel Bootcamp', href: 'https://laravel.com/docs/master' },
     ],
     youtubeChannels: [
       { label: 'Laravel Daily', href: 'https://www.youtube.com/@LaravelDaily' },

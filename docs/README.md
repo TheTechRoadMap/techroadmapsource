@@ -8,6 +8,7 @@ Current app version: **1.2.1**. The version is maintained in `package.json` and 
 - [Certification verification](./CERTIFICATION_VERIFICATION.md) records researched removals, additions, and unresolved checks.
 - [Career and roadmap integration](./CAREER_ROADMAP_CERTIFICATION_INTEGRATION.md) explains the ID mapping and shared recommendation functions.
 - [UI/UX improvements](./UI_UX_IMPROVEMENTS.md) records catalog, responsive, and accessibility changes.
+- [Legal notices](./LEGAL_NOTICES.md) explains the published privacy, terms, and copyright notices and lists items to verify before launch.
 - [Project architecture](./PROJECT_ARCHITECTURE.md) maps routes, application data, persistence, and external services.
 - [Changelog](./CHANGELOG.md) summarizes this update.
 - [Maintenance guide](./MAINTENANCE_GUIDE.md) gives the recurring update and validation workflow.

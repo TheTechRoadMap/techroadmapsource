@@ -22,7 +22,21 @@ AWS and Microsoft use local brand glyphs, and Oracle uses a local wordmark, all 
 
 ## Theme
 
-New catalog and recommendation styles use existing dark-theme variables and explicit light-theme colors. The existing theme toggle remains browser-local and controls `data-theme` on the document root.
+The existing theme toggle remains browser-local and controls `data-theme` on the document root. Shared page, card, navigation, and control styles retain the established dark and light palettes while using consistent borders and rounded corners. Prominent blur, glow, heavy shadows, and hover lifts are reduced; keyboard focus indicators remain visible.
+
+## Homepage and shared styling
+
+The homepage hero presents the main roadmap and career links, a short set of platform counts, and a decorative learning progression. Featured career cards can be saved locally in the browser; the news carousel and career-quiz call to action remain part of the page. The hero and career grid adapt to narrow screens.
+
+Team and contact social links on the About page use the same soft rounded-square button shape in both themes.
+
+## Footer and information pages
+
+The shared footer groups links into Explore, About, and Policies sections. It links to the How TechRoadMap Works guide, Privacy Policy, Terms of Use, and Copyright & Content pages. Contact us opens the existing About page, which includes the team contact details and social links.
+
+The footer uses the theme's panel surface and a subtle top border. Hover changes link text color only; keyboard focus retains the site's visible focus outline. Its content uses a centered max-width layout with responsive spacing; the copyright and Contact us are centered together on wider screens and stack on narrow screens to avoid being pushed to opposite edges.
+
+The information pages explain how recommendations, roadmaps, certification references, and news work; describe local browser storage and external requests; and clarify that career guidance is informational and external providers have their own terms. Legal notices should be reviewed and completed for the operator and jurisdictions before public launch.
 
 ## Validation
 

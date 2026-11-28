@@ -18,6 +18,7 @@ import {
 } from '../src/data/findPathData.js';
 import { languages } from '../src/data/languages.js';
 import { roadmaps } from '../src/data/roadmaps.js';
+import { roadmapsData } from '../src/data/roadmapsData.js';
 import { SAMPLE_TECH_NEWS } from '../src/data/techNews.js';
 import {
   categorizeTechStory,
@@ -184,6 +185,28 @@ test('technology connections point to real roadmap and technology records', () =
   Object.entries(technologyConnections).forEach(([roadmapId, connections]) => {
     assert.ok(roadmapIds.has(roadmapId), roadmapId);
     connections.forEach((connection) => assert.ok(technologyIds.has(connection.id), connection.id));
+  });
+});
+
+test('roadmap resources use direct book searches and available YouTube destinations', () => {
+  const unavailableYouTubeIds = new Set(['m4-HM_HHiV4', 'TAGzxRMloyU', 'zJg13bQ5bvo']);
+
+  roadmapsData.forEach((roadmap) => {
+    roadmap.steps.forEach((step) => {
+      step.resources.forEach((resource) => {
+        assert.equal(isSafeHttpsUrl(resource.url), true, `${roadmap.id}: ${resource.title}`);
+        assert.doesNotMatch(resource.url, /amazon\.com/i);
+
+        if (resource.type === 'video') {
+          const videoId = getYouTubeVideoId(resource.url);
+          if (videoId) assert.equal(unavailableYouTubeIds.has(videoId), false, resource.url);
+        }
+
+        if (resource.type === 'book') {
+          assert.match(resource.url, /^https:\/\/books\.google\.com\/books\?q=/);
+        }
+      });
+    });
   });
 });
 
