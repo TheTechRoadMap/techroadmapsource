@@ -8,6 +8,12 @@ The application is a Vite-built React single-page application. `src/main.jsx` mo
 
 The policy pages and pre-launch review points are documented in [Legal notices](./LEGAL_NOTICES.md).
 
+## Styling
+
+`src/styles/index.css` is the stylesheet entry point and imports the CSS files in cascade-sensitive order. Shared foundations, theme tokens, typography, and reusable component styles live in `src/styles/shared/`; page-specific styles live in `src/styles/pages/`. The styles remain global CSS, so existing class names are preserved rather than converted to CSS Modules.
+
+The theme toggle sets `data-theme` on the document root. Dark and light theme tokens are defined in `src/styles/shared/theme.css`; the light canvas background is `rgb(232, 240, 249)`.
+
 ## Data and shared components
 
 - Career profiles and career-to-roadmap associations: `src/data/careersData.js`.

@@ -1,0 +1,40 @@
+.info-page {
+  width: 100%;
+  max-width: 56rem;
+  margin: 0 auto;
+}
+
+.info-page__sections {
+  display: grid;
+  gap: 1rem;
+}
+
+.info-page__section h2 {
+  margin-top: 0;
+  color: var(--text-primary);
+  font-size: 1.2rem;
+}
+
+.info-page__section p {
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.info-page__section p:last-child {
+  margin-bottom: 0;
+}
+
+.info-page__updated {
+  color: var(--text-muted) !important;
+  font-size: 0.9rem !important;
+}
+
+.info-page__related {
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+.info-page__related a {
+  color: var(--brand-soft);
+}
+

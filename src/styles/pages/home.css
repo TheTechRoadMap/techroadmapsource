@@ -1,0 +1,382 @@
+
+/* ─── HOME PAGE (Image 1 & Image 2 Layouts) ──────────────────────────────── */
+
+.home-page-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 3.5rem;
+  padding-bottom: 4rem;
+}
+
+/* 2-Column Hero */
+.home-hero--two-col {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+@media (max-width: 960px) {
+  .home-hero--two-col {
+    grid-template-columns: 1fr;
+  }
+}
+
+.home-hero__preview {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-progression-card {
+  width: 100%;
+  max-width: 340px;
+  padding: 1.5rem;
+  border-radius: 1.25rem;
+  background: rgba(11, 20, 42, 0.75);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.hero-step-row {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.hero-step-circle {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 999px;
+  background: var(--brand);
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 0 12px rgba(96, 165, 250, 0.32);
+}
+
+.hero-step-pill {
+  flex-grow: 1;
+  padding: 0.75rem 1.15rem;
+  border-radius: 0.75rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  color: var(--text-primary);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* Home Section Header */
+.home-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.home-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 1.75rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.home-section-title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.75rem, 3.2vw, 2.35rem);
+  font-weight: 800;
+  margin: 0 0 0.35rem;
+  color: var(--text-primary);
+}
+
+.home-section-subtitle {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  margin: 0;
+}
+
+.home-section-link {
+  color: var(--brand-soft);
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  transition: color var(--transition-base), transform var(--transition-base);
+}
+
+.home-section-link:hover {
+  color: var(--text-primary);
+  transform: translateX(2px);
+}
+
+/* Career Explorer Grid (Image 1) */
+.home-career-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+@media (max-width: 1024px) {
+  .home-career-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .home-career-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.home-career-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.6rem;
+  border-radius: 1rem;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.home-career-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--brand);
+  box-shadow: var(--shadow);
+}
+
+.home-career-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
+}
+
+.home-career-card__icon-box {
+  width: 2.85rem;
+  height: 2.85rem;
+  border-radius: 0.75rem;
+  background: rgba(96, 165, 250, 0.12);
+  border: 1px solid rgba(96, 165, 250, 0.28);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--brand);
+}
+
+.home-career-card__save-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.65rem;
+  border-radius: 0.5rem;
+  background: var(--panel-strong);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.home-career-card__save-btn:hover,
+.home-career-card__save-btn.is-saved {
+  background: rgba(96, 165, 250, 0.15);
+  border-color: var(--brand);
+  color: var(--brand-soft);
+}
+
+.home-career-card__title {
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  font-weight: 800;
+  margin: 0 0 0.5rem;
+  color: var(--text-primary);
+}
+
+.home-career-card__blurb {
+  font-size: 0.925rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+  margin: 0 0 1.25rem;
+  flex-grow: 1;
+}
+
+.home-career-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 1.25rem;
+}
+
+.home-career-card__footer {
+  margin-top: auto;
+  padding-top: 0.5rem;
+}
+
+.home-career-card__link {
+  color: var(--brand-soft);
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  transition: all var(--transition-base);
+}
+
+.home-career-card__link:hover {
+  color: var(--text-primary);
+  transform: translateX(2px);
+}
+
+/* News Slider Controls Bar (Image 2) */
+.news-heading-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.news-slider__bottom-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.5rem;
+  padding-top: 0.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.news-slider__bottom-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+/* Discover CTA Banner (Image 2) */
+.home-cta-banner {
+  border-radius: 1.25rem;
+  background: #09132b;
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  padding: 3.75rem 2rem;
+  text-align: center;
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.35);
+}
+
+.home-cta-content {
+  max-width: 44rem;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.home-cta-title {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 3.8vw, 2.65rem);
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0;
+}
+
+.home-cta-subtitle {
+  font-size: 1.05rem;
+  color: #94a3b8;
+  line-height: 1.6;
+  margin: 0 0 1rem;
+  max-width: 36rem;
+}
+
+.home-cta-btn {
+  padding: 0.85rem 2.25rem !important;
+  font-size: 1rem !important;
+  border-radius: 0.75rem !important;
+}
+
+/* ─── HOME LIGHT MODE OVERRIDES ─────────────────────────────────────────── */
+
+[data-theme="light"] .home-section-title {
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .home-section-subtitle {
+  color: #334155 !important;
+}
+
+[data-theme="light"] .home-section-link,
+[data-theme="light"] .home-career-card__link {
+  color: #2563eb !important;
+}
+
+[data-theme="light"] .home-section-link:hover,
+[data-theme="light"] .home-career-card__link:hover {
+  color: #1d4ed8 !important;
+}
+
+[data-theme="light"] .home-career-card {
+  background: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04) !important;
+}
+
+[data-theme="light"] .home-career-card:hover {
+  border-color: #2563eb !important;
+  box-shadow: 0 8px 24px rgba(37, 99, 235, 0.1) !important;
+}
+
+[data-theme="light"] .home-career-card__title {
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .home-career-card__blurb {
+  color: #334155 !important;
+}
+
+[data-theme="light"] .home-career-card__icon-box {
+  background: rgba(37, 99, 235, 0.1) !important;
+  border-color: rgba(37, 99, 235, 0.25) !important;
+  color: #2563eb !important;
+}
+
+[data-theme="light"] .home-career-card__save-btn {
+  background: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+  color: #475569 !important;
+}
+
+[data-theme="light"] .home-career-card__save-btn:hover,
+[data-theme="light"] .home-career-card__save-btn.is-saved {
+  background: #e2e8f0 !important;
+  border-color: #2563eb !important;
+  color: #2563eb !important;
+}
+
+[data-theme="light"] .hero-progression-card {
+  background: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06) !important;
+}
+
+[data-theme="light"] .hero-step-pill {
+  background: #f8fafc !important;
+  border-color: #e2e8f0 !important;
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .home-cta-banner {
+  background: #1e293b !important;
+  border-color: rgba(148, 163, 184, 0.25) !important;
+}

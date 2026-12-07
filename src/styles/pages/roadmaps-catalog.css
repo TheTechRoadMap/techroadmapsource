@@ -1,0 +1,291 @@
+
+/* ─── ROADMAPS LIGHT MODE OVERRIDES ─────────────────────────────────────── */
+
+[data-theme="light"] .roadmap-search .search-input {
+  background: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04) !important;
+}
+
+[data-theme="light"] .roadmap-search .search-input::placeholder {
+  color: #64748b !important;
+}
+
+[data-theme="light"] .roadmap-search .search-input:focus {
+  border-color: #2563eb !important;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2) !important;
+}
+
+[data-theme="light"] .roadmaps-header h1 {
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .roadmaps-header p {
+  color: #334155 !important;
+}
+
+[data-theme="light"] .roadmap-pill {
+  background: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+  color: #475569 !important;
+}
+
+[data-theme="light"] .roadmap-pill:hover {
+  background: #e2e8f0 !important;
+  color: #0f172a !important;
+  border-color: #94a3b8 !important;
+}
+
+[data-theme="light"] .roadmap-pill.is-active {
+  background: #2563eb !important;
+  border-color: #2563eb !important;
+  color: #ffffff !important;
+}
+
+[data-theme="light"] .roadmap-catalog-card {
+  background: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04) !important;
+}
+
+[data-theme="light"] .roadmap-catalog-card:hover {
+  border-color: #2563eb !important;
+  box-shadow: 0 8px 24px rgba(37, 99, 235, 0.1) !important;
+}
+
+[data-theme="light"] .roadmap-card__title {
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .roadmap-card__blurb {
+  color: #334155 !important;
+}
+
+[data-theme="light"] .step-pill {
+  background: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+  color: #334155 !important;
+}
+
+[data-theme="light"] .step-pill--more {
+  background: rgba(37, 99, 235, 0.1) !important;
+  border-color: rgba(37, 99, 235, 0.25) !important;
+  color: #1d4ed8 !important;
+}
+
+[data-theme="light"] .roadmap-card__link {
+  color: #2563eb !important;
+}
+
+[data-theme="light"] .roadmap-card__link:hover {
+  color: #1d4ed8 !important;
+}
+
+[data-theme="light"] .step-card,
+[data-theme="light"] .sidebar-card {
+  background: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04) !important;
+}
+
+[data-theme="light"] .step-card__title,
+[data-theme="light"] .current-step-title,
+[data-theme="light"] .related-block-title,
+[data-theme="light"] .related-cert-name {
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .step-card__desc,
+[data-theme="light"] .current-step-sub {
+  color: #334155 !important;
+}
+
+[data-theme="light"] .resource-item-pill,
+[data-theme="light"] .related-cert-item {
+  background: #f8fafc !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .resource-item-pill:hover,
+[data-theme="light"] .related-cert-item:hover {
+  background: #f1f5f9 !important;
+  border-color: #2563eb !important;
+}
+
+[data-theme="light"] .resource-title {
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .resource-desc {
+  color: #334155 !important;
+}
+
+[data-theme="light"] .roadmap-card__footer,
+[data-theme="light"] .step-card__body {
+  border-top-color: #e2e8f0 !important;
+}
+
+[data-theme="light"] .step-resources-toggle-btn {
+  background: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+  color: #1d4ed8 !important;
+}
+
+[data-theme="light"] .step-resources-toggle-btn:hover {
+  background: #e2e8f0 !important;
+  border-color: #2563eb !important;
+  color: #1e40af !important;
+}
+
+/* ─── ROADMAPS EXPLORER CATALOG (Image 1) ────────────────────────────────── */
+
+.roadmaps-page {
+  padding-bottom: 2.5rem;
+}
+
+.roadmaps-header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.roadmaps-header h1 {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  font-size: clamp(2.5rem, 4.5vw, 3.75rem);
+  margin: 0;
+}
+
+.roadmaps-header p {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  max-width: 48rem;
+  margin: 0;
+}
+
+.roadmap-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  padding: 0;
+}
+
+.roadmap-search {
+  position: relative;
+  flex: 0 1 18rem;
+  width: 18rem;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.roadmap-search .career-search-input {
+  width: 100%;
+  min-width: 0;
+}
+
+.roadmap-category-pills {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.roadmap-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+.roadmap-catalog-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.75rem;
+  border-radius: 1rem;
+  background: rgba(15, 23, 42, 0.7);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  backdrop-filter: blur(12px);
+  transition: transform 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
+}
+
+.roadmap-catalog-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(96, 165, 250, 0.35);
+  box-shadow: 0 16px 36px rgba(2, 6, 23, 0.5);
+}
+
+.roadmap-card__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.9rem;
+}
+
+.roadmap-card__title {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.25rem;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+  margin: 0 0 0.6rem;
+}
+
+.roadmap-card__blurb {
+  font-family: var(--font-body);
+  font-size: 0.94rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  margin: 0 0 1.5rem;
+  flex-grow: 1;
+}
+
+.roadmap-card__steps-preview {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0 0 1.25rem;
+}
+
+.step-pill {
+  padding: 0.25rem 0.6rem;
+  border-radius: 0.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.step-pill--more {
+  background: rgba(96, 165, 250, 0.12);
+  color: var(--brand-soft);
+  border-color: rgba(96, 165, 250, 0.2);
+  font-weight: 700;
+}
+
+.roadmap-card__footer {
+  margin-top: auto;
+  padding-top: 0.75rem;
+  width: 100%;
+}
+
+.roadmap-card__link {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--brand-soft);
+  text-decoration: none;
+  transition: color 180ms ease, transform 180ms ease;
+}
+
+.roadmap-card__link:hover {
+  color: var(--text-primary);
+}
