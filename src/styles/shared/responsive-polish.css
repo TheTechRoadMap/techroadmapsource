@@ -1,0 +1,344 @@
+
+@media (min-width: 721px) {
+  .site-nav__controls {
+    order: 3;
+  }
+
+  .site-nav .nav-panel {
+    order: 2;
+  }
+}
+
+@media (max-width: 720px) {
+  .site-nav {
+    align-items: center;
+  }
+
+  .roadmap-search {
+    flex-basis: 100%;
+    width: 100%;
+  }
+
+  .roadmap-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .roadmap-category-pills {
+    width: 100%;
+  }
+
+  .site-nav__controls {
+    margin-left: auto;
+  }
+
+  .site-nav__controls .theme-toggle-btn {
+    width: auto;
+    min-height: 2.5rem;
+    padding: 0.45rem 0.7rem;
+  }
+
+  .site-nav__controls .theme-toggle-btn span {
+    display: none;
+  }
+
+  .site-nav .nav-panel {
+    position: absolute;
+    top: calc(100% + 0.5rem);
+    right: 1rem;
+    left: 1rem;
+    z-index: 20;
+    width: auto;
+    padding: 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 0.85rem;
+    background: var(--bg-deep);
+    box-shadow: var(--shadow-md);
+  }
+
+  .site-nav .nav-panel.is-open {
+    padding-top: 0.75rem;
+  }
+
+  [data-theme="light"] .site-nav .nav-panel {
+    background: #ffffff;
+    border-color: #cbd5e1;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
+  }
+}
+
+[data-theme="light"] .home-cta-banner {
+  background: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08) !important;
+}
+
+[data-theme="light"] .home-cta-title {
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .home-cta-subtitle {
+  color: #334155 !important;
+}
+
+[data-theme="light"] .roadmaps-page .roadmap-card__title,
+[data-theme="light"] .roadmaps-page .roadmap-card__blurb,
+[data-theme="light"] .roadmaps-page .roadmap-card__link {
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .roadmaps-page .roadmap-card__blurb {
+  color: #334155 !important;
+}
+
+[data-theme="light"] .roadmaps-page .roadmap-card__link {
+  color: #2563eb !important;
+}
+
+[data-theme="light"] .quiz-fieldset legend,
+[data-theme="light"] .match-intro h2,
+[data-theme="light"] .match-card h2 {
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .quiz-progress,
+[data-theme="light"] .match-intro p,
+[data-theme="light"] .match-card p {
+  color: #475569 !important;
+}
+
+[data-theme="light"] .quiz-option {
+  background: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .quiz-option:hover,
+[data-theme="light"] .quiz-option:focus-visible,
+[data-theme="light"] .quiz-option.is-selected {
+  background: #eff6ff !important;
+  border-color: #2563eb !important;
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .quiz-option__marker {
+  border-color: #2563eb;
+}
+
+@media (max-width: 720px) {
+  .site-nav--menu-open .brand-mark {
+    visibility: hidden;
+  }
+
+  .home-hero {
+    padding: 2rem 1.1rem 1.5rem;
+    border-radius: 1rem;
+  }
+
+  .home-hero__title {
+    font-size: clamp(2.15rem, 11vw, 3rem);
+  }
+
+  .home-hero__subtitle {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .home-hero__actions,
+  .hero-btn {
+    width: 100%;
+  }
+
+  .home-hero__actions {
+    gap: 0.65rem;
+    margin-bottom: 1.75rem;
+  }
+
+  .home-hero__stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.8rem;
+  }
+
+  .hero-stat-item {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.1rem;
+  }
+
+  .hero-progression-card {
+    max-width: none;
+    padding: 1rem;
+  }
+
+  .hero-step-row {
+    align-items: flex-start;
+  }
+
+  .hero-step-pill {
+    min-width: 0;
+    padding: 0.65rem 0.8rem;
+    overflow-wrap: anywhere;
+  }
+
+  .home-cta-banner {
+    padding: 2.25rem 1.1rem;
+  }
+
+  .home-cta-title {
+    font-size: clamp(1.7rem, 8vw, 2.35rem);
+  }
+
+  .quiz-card {
+    padding: 1rem;
+  }
+
+  .quiz-fieldset legend {
+    font-size: 1.2rem;
+    overflow-wrap: anywhere;
+  }
+
+  .quiz-option {
+    align-items: flex-start;
+    min-height: 3.25rem;
+    padding: 0.85rem;
+    overflow-wrap: anywhere;
+  }
+
+  .quiz-actions {
+    flex-direction: column-reverse;
+  }
+
+  .quiz-actions .button-link {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .certification-folder__summary {
+    gap: 0.55rem;
+  }
+
+  .certification-folder__identity {
+    flex: 1 1 auto;
+    gap: 0.6rem;
+  }
+
+  .certification-folder__name {
+    flex: 1 1 auto;
+    overflow: visible;
+    overflow-wrap: anywhere;
+    text-overflow: clip;
+    white-space: normal;
+  }
+
+  .certification-folder__link {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: start;
+    gap: 0.45rem 0.65rem;
+  }
+
+  .certification-folder__link > span:first-child {
+    grid-column: 1 / -1;
+  }
+
+  .certification-folder__detail-label {
+    grid-column: 1;
+  }
+
+  .certification-folder__link > svg {
+    grid-column: 2;
+    align-self: center;
+  }
+}
+
+.site-footer {
+  border-top: 1px solid var(--border);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  background: var(--panel);
+  color: var(--text-secondary);
+}
+
+[data-theme="light"] .site-footer {
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.site-footer__inner {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: clamp(2rem, 4vw, 2.5rem) clamp(1rem, 3vw, 1.5rem) 1.25rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(1.5rem, 3vw, 2rem);
+}
+
+.site-footer__brand {
+  max-width: 21rem;
+}
+
+.site-footer__logo {
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.site-footer__brand p {
+  margin: 0.6rem 0 0;
+  line-height: 1.6;
+}
+
+.site-footer__links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem 1rem;
+}
+
+.site-footer__group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.65rem;
+}
+
+.site-footer__group h2 {
+  margin: 0 0 0.2rem;
+  color: var(--text-primary);
+  font-size: 0.9rem;
+}
+
+.site-footer__group a,
+.site-footer__bottom a {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+.site-footer__group a:hover,
+.site-footer__group a:focus-visible,
+.site-footer__bottom a:hover,
+.site-footer__bottom a:focus-visible {
+  color: var(--brand);
+}
+
+.site-footer__bottom {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  text-align: center;
+}
+
+.site-footer__bottom p {
+  margin: 0;
+  font-size: 0.85rem;
+}
+

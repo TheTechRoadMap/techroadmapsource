@@ -49,7 +49,7 @@ export function useTechNews() {
 
 export function getNewsFeedLabel(feedMode) {
   if (feedMode === 'live') {
-    return 'Live from Hacker News';
+    return 'Live from Hacker News and South Africa';
   }
   if (feedMode === 'cache') {
     return 'Recently updated';

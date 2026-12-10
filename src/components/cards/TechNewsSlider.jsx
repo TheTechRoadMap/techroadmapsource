@@ -108,7 +108,7 @@ export default function TechNewsSlider() {
       <div className="section-heading-row news-heading-row">
         <div>
           <h2>Latest Tech News</h2>
-          <p>Stay current with the technology world</p>
+          <p>South African and global technology news, with a focus on cybersecurity</p>
         </div>
         <Link className="home-section-link news-header-link" to="/news">
           View All News

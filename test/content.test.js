@@ -24,6 +24,7 @@ import {
   categorizeTechStory,
   loadTechNews,
   mapHackerNewsStory,
+  mapSouthAfricanNewsItem,
 } from '../src/data/techNews.js';
 import { technologyConnections } from '../src/data/technologyConnections.js';
 import {
@@ -106,6 +107,7 @@ test('valid videos connect to certifications and invalid videos are rejected', (
 
 test('news search, category filtering, sorting, and URLs are valid', () => {
   SAMPLE_TECH_NEWS.forEach((article) => assert.equal(isSafeHttpsUrl(article.articleUrl), true));
+  assert.ok(SAMPLE_TECH_NEWS.some((article) => article.region === 'South Africa' && article.category === 'Cybersecurity'));
   const aiNews = filterNews(SAMPLE_TECH_NEWS, {
     category: 'Artificial Intelligence',
     sort: 'newest',
@@ -134,6 +136,27 @@ test('live Hacker News stories are safely normalized and categorized', () => {
   assert.equal(isSafeHttpsUrl(article.articleUrl), true);
   assert.equal(mapHackerNewsStory({ id: 1, type: 'story', title: 'Unsafe', url: 'javascript:alert(1)', time: 1 }), null);
   assert.equal(categorizeTechStory('Critical ransomware vulnerability'), 'Cybersecurity');
+});
+
+test('South African RSS items are safely normalized and cybersecurity is categorized', () => {
+  const feedItem = {
+    title: 'Malware attack disrupts South African port operations',
+    description: 'An incident affects port systems.<img src="https://images.example.com/incident.jpg">',
+    link: 'https://techcentral.co.za/port-malware-incident/',
+    pubDate: '2026-12-07 08:00:00',
+    thumbnail: '',
+  };
+  const article = mapSouthAfricanNewsItem(feedItem, 'TechCentral');
+
+  assert.equal(article.category, 'Cybersecurity');
+  assert.equal(article.region, 'South Africa');
+  assert.equal(article.source, 'TechCentral');
+  assert.equal(
+    article.imageUrl,
+    new URL('../src/assets/Images/news/cybersecurity.jpg', import.meta.url).href,
+  );
+  assert.equal(isSafeHttpsUrl(article.articleUrl), true);
+  assert.equal(mapSouthAfricanNewsItem({ ...feedItem, link: 'javascript:alert(1)' }, 'TechCentral'), null);
 });
 
 test('live news loader uses the API and falls back safely when it is unavailable', async () => {
@@ -167,6 +190,52 @@ test('live news loader uses the API and falls back safely when it is unavailable
   });
   assert.equal(fallback.mode, 'fallback');
   assert.equal(fallback.items, SAMPLE_TECH_NEWS);
+});
+
+test('live news loader combines South African coverage with Hacker News', async () => {
+  const stories = new Map([
+    [21, { id: 21, type: 'story', time: 1785100000, title: 'A new JavaScript runtime', url: 'https://example.com/js', score: 20 }],
+    [22, { id: 22, type: 'story', time: 1785100001, title: 'Cloud security breach response', url: 'https://example.org/security', score: 15 }],
+  ]);
+  const fetchImpl = async (url) => {
+    if (url.endsWith('/topstories.json')) {
+      return { ok: true, json: async () => [21, 22] };
+    }
+
+    if (url.includes('/item/')) {
+      return { ok: true, json: async () => stories.get(Number(url.match(/\/item\/(\d+)\.json$/)?.[1])) };
+    }
+
+    const feedUrl = new URL(url).searchParams.get('rss_url');
+    return {
+      ok: true,
+      json: async () => ({
+        status: 'ok',
+        items: feedUrl.includes('techcentral.co.za')
+          ? [{
+              title: 'Malware disrupts South African port operations',
+              description: 'An incident affects port systems.',
+              link: 'https://techcentral.co.za/port-malware-incident/',
+              pubDate: '2026-12-07 08:00:00',
+            }]
+          : [],
+      }),
+    };
+  };
+  const result = await loadTechNews({
+    fetchImpl,
+    forceRefresh: true,
+    now: 1785101000000,
+    storage: null,
+    storyLimit: 3,
+  });
+
+  assert.equal(result.mode, 'live');
+  assert.equal(result.items.length, 3);
+  assert.equal(result.items[0].region, 'South Africa');
+  assert.equal(result.items[0].category, 'Cybersecurity');
+  assert.equal(result.items[1].category, 'Cybersecurity');
+  assert.equal(result.items[2].id, 'hn-21');
 });
 
 test('quiz returns three ranked roadmap recommendations', () => {

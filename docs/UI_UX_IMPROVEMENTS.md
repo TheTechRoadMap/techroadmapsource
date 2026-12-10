@@ -22,7 +22,9 @@ AWS and Microsoft use local brand glyphs, and Oracle uses a local wordmark, all 
 
 ## Theme
 
-The existing theme toggle remains browser-local and controls `data-theme` on the document root. Shared page, card, navigation, and control styles retain the established dark and light palettes while using consistent borders and rounded corners. Prominent blur, glow, heavy shadows, and hover lifts are reduced; keyboard focus indicators remain visible.
+The existing theme toggle remains browser-local and controls `data-theme` on the document root. The light theme uses `rgb(232, 240, 249)` for the page canvas, with shared page, card, navigation, and control styles using the theme tokens. Both themes retain consistent borders and rounded corners. Prominent blur, glow, heavy shadows, and hover lifts are reduced; keyboard focus indicators remain visible.
+
+Styles are organized through `src/styles/index.css`, which imports reusable styles from `src/styles/shared/` and page-specific styles from `src/styles/pages/`. Import order preserves the CSS cascade.
 
 ## Homepage and shared styling
 
