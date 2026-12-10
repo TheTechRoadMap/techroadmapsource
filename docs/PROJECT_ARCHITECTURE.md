@@ -31,7 +31,7 @@ Browser `localStorage` stores the selected theme, roadmap completion state, comp
 
 ## External services and links
 
-The news data layer (`src/data/techNews.js`) fetches stories from the public Hacker News Firebase API and has local/fallback content. The site also loads fonts from Google Fonts and news images from Unsplash. Certification, learning, video, and roadmap resource links navigate to external provider or resource sites; they are not proxied by the application.
+The news data layer (`src/data/techNews.js`) combines stories from the public Hacker News Firebase API with South African TechCentral and ITWeb RSS feeds, parsed through RSS2JSON. South African cybersecurity coverage is prioritized, and curated local/global fallback content is available when live sources cannot be reached. The site also loads fonts from Google Fonts and news images from Unsplash. Certification, learning, video, and roadmap resource links navigate to external provider or resource sites; they are not proxied by the application.
 
 ## Tooling
 

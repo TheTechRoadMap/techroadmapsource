@@ -1,6 +1,23 @@
 import React, { useState } from 'react';
 import { formatArticleDate, isSafeHttpsUrl } from '../../utils/contentUtils.js';
 
+function isSafeImageUrl(url) {
+  if (isSafeHttpsUrl(url)) {
+    return true;
+  }
+
+  if (typeof url !== 'string' || typeof window === 'undefined') {
+    return false;
+  }
+
+  try {
+    const imageUrl = new URL(url, window.location.href);
+    return imageUrl.origin === window.location.origin && ['http:', 'https:'].includes(imageUrl.protocol);
+  } catch {
+    return false;
+  }
+}
+
 export default function TechNewsCard({ article }) {
   const [imageFailed, setImageFailed] = useState(false);
 
@@ -17,7 +34,7 @@ export default function TechNewsCard({ article }) {
         rel="noopener noreferrer"
         target="_blank"
       >
-        {isSafeHttpsUrl(article.imageUrl) && !imageFailed ? (
+        {isSafeImageUrl(article.imageUrl) && !imageFailed ? (
           <img
             alt=""
             className="news-card__image"
@@ -31,7 +48,10 @@ export default function TechNewsCard({ article }) {
           </div>
         )}
         <div className="news-card__body">
-          <span className="eyebrow">{article.category}</span>
+          <span className="eyebrow">
+            {article.category}
+            {article.region ? ` · ${article.region}` : ''}
+          </span>
           <h3>{article.title}</h3>
           <p>{article.summary}</p>
           <div className="news-card__meta">

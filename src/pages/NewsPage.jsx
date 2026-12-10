@@ -29,7 +29,7 @@ export default function NewsPage() {
 
   usePageMeta(
     'Tech News - TechRoadMap',
-    'Browse curated technology news from original publishers across AI, software, cloud, security, data, and careers.',
+    'Browse live South African and global technology news, with a focus on cybersecurity, threats, and industry developments.',
   );
 
   const items = useMemo(
@@ -49,7 +49,7 @@ export default function NewsPage() {
       <header className="header">
         <span className="eyebrow">Curated external reading</span>
         <h1>Tech News</h1>
-        <p>Explore developments shaping technology, then continue to the original publisher for the full story.</p>
+        <p>Follow South African and global technology developments, with extra focus on cybersecurity and industry threats.</p>
       </header>
 
       <section className="search-filter news-filters" aria-label="News filters">
