@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { usePageMeta } from '../utils/pageMeta.js';
 
-const updatedDate = 'November 28, 2026';
+const updatedDate = 'December 7, 2026';
 
 const pages = {
   'how-it-works': {
@@ -35,7 +35,7 @@ const pages = {
       {
         title: 'Technology news',
         paragraphs: [
-          'The news page requests public story information from the Hacker News Firebase API and may show a curated fallback if live data cannot be loaded. News items link to independent publishers. TechRoadMap does not control those sites or endorse every linked article.',
+          'The news page requests public story information from the Hacker News Firebase API and South African RSS feeds from TechCentral and ITWeb through RSS2JSON. It may show a curated fallback if live data cannot be loaded. News items link to independent publishers. TechRoadMap does not control those sites or endorse every linked article.',
         ],
       },
       {
@@ -63,7 +63,7 @@ const pages = {
       {
         title: 'Requests to external services',
         paragraphs: [
-          'The live news feature requests public data from the Hacker News Firebase API. The page also loads fonts from Google Fonts and uses images hosted by Unsplash. Opening certification, resource, news, or social links takes you to third-party sites.',
+          'The live news feature requests public data from the Hacker News Firebase API and South African TechCentral and ITWeb RSS feeds through RSS2JSON. The page also loads fonts from Google Fonts and uses images hosted by Unsplash. Opening certification, resource, news, or social links takes you to third-party sites.',
           'When your browser contacts those services, they may receive technical information such as your IP address, browser details, and request time, and may process it under their own privacy notices. We do not control their collection or use of information.',
         ],
       },

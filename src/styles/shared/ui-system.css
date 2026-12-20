@@ -1,0 +1,576 @@
+
+/* Shared visual system: restrained surfaces, clear hierarchy, and consistent controls. */
+:root {
+  color: #e5eefb;
+  background: #08111f;
+  --bg-base: #08111f;
+  --bg-deep: #020617;
+  --panel: rgba(15, 23, 42, 0.78);
+  --panel-soft: rgba(255, 255, 255, 0.05);
+  --panel-strong: rgba(255, 255, 255, 0.08);
+  --border: rgba(148, 163, 184, 0.2);
+  --text-primary: #e5eefb;
+  --text-secondary: #a9bbd4;
+  --text-muted: #7e90ac;
+  --brand: #60a5fa;
+  --brand-soft: #93c5fd;
+  --brand-strong: #2563eb;
+  --brand-surface: rgba(96, 165, 250, 0.12);
+  --brand-border: rgba(96, 165, 250, 0.25);
+  --accent-surface: rgba(96, 165, 250, 0.12);
+  --accent-border: rgba(96, 165, 250, 0.2);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.12);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.16);
+  --shadow: 0 4px 16px rgba(0, 0, 0, 0.16);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.2);
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 0.875rem;
+  --radius-2xl: 1rem;
+}
+
+[data-theme="light"] {
+  color: #0f172a;
+  background: #f8fafc;
+  --bg-base: #f8fafc;
+  --bg-deep: #f1f5f9;
+  --panel: #ffffff;
+  --panel-soft: #f8fafc;
+  --panel-strong: #f1f5f9;
+  --border: rgba(203, 213, 225, 0.8);
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  --brand: #2563eb;
+  --brand-soft: #1d4ed8;
+  --brand-strong: #1e40af;
+  --brand-surface: rgba(37, 99, 235, 0.1);
+  --brand-border: rgba(37, 99, 235, 0.25);
+  --accent-surface: rgba(37, 99, 235, 0.1);
+  --accent-border: rgba(37, 99, 235, 0.25);
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 2px 8px rgba(15, 23, 42, 0.05);
+  --shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+  --shadow-lg: 0 4px 12px rgba(15, 23, 42, 0.06);
+}
+
+html,
+body {
+  background: var(--bg-base);
+  color: var(--text-primary);
+}
+
+body {
+  line-height: 1.6;
+}
+
+.site-nav-shell {
+  background: var(--bg-base);
+  border-bottom-color: var(--border);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: none;
+}
+
+.site-nav {
+  min-height: 4.25rem;
+  padding-top: 0.65rem;
+  padding-bottom: 0.65rem;
+}
+
+.brand-mark {
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.nav-links {
+  gap: 0.25rem;
+}
+
+.nav-link {
+  border-radius: 0.45rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.nav-link:hover,
+.nav-link:focus-visible,
+.nav-link.is-active {
+  color: var(--text-primary);
+  background: var(--panel-strong);
+  border-color: transparent;
+}
+
+.nav-link.is-active {
+  box-shadow: inset 0 -2px 0 var(--brand);
+}
+
+.theme-toggle-btn,
+.menu-toggle {
+  border-radius: 0.5rem;
+  background: var(--panel);
+  border-color: var(--border);
+  color: var(--text-secondary);
+}
+
+.container {
+  max-width: 76rem;
+  padding-top: 2rem;
+  padding-bottom: 3rem;
+}
+
+.page-stack {
+  gap: 2rem;
+}
+
+.header h1,
+.roadmap-header h1,
+.career-explorer-header h1,
+.home-section-title,
+.catalog-page-header h1,
+.page-header h1 {
+  color: var(--text-primary);
+  letter-spacing: -0.025em;
+}
+
+.header p,
+.roadmap-header p,
+.detail-summary,
+.career-explorer-header p,
+.page-header p {
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.glass-card,
+.search-filter,
+.info-section,
+.guide-section,
+.stats-section,
+.mission,
+.team-card,
+.contact-card,
+.roadmap-section,
+.news-feature,
+.career-card,
+.catalog-card,
+.cert-card,
+.certification-card,
+.news-card,
+.video-card,
+.quiz-card,
+.match-card,
+.skeleton-card,
+.roadmap-card,
+.roadmap-catalog-card,
+.job-card,
+.phase-card,
+.portfolio-project-card,
+.career-info-card,
+.career-detail-card,
+.career-progression-card,
+.cert-recommendation-card,
+.video-recommendation-card,
+.mission-slider-card,
+.step-card,
+.sidebar-card,
+.lang-card,
+.detail-card,
+.career-detail__card,
+.home-hero-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+.glass-card:hover,
+.career-card:hover,
+.catalog-card:hover,
+.cert-card:hover,
+.certification-card:hover,
+.news-card:hover,
+.video-card:hover,
+.quiz-card:hover,
+.match-card:hover,
+.roadmap-card:hover,
+.roadmap-catalog-card:hover,
+.job-card:hover,
+.phase-card:hover,
+.portfolio-project-card:hover,
+.career-info-card:hover,
+.career-detail-card:hover,
+.career-progression-card:hover,
+.cert-recommendation-card:hover,
+.video-recommendation-card:hover,
+.mission-slider-card:hover,
+.step-card:hover,
+.sidebar-card:hover {
+  border-color: #64748b;
+  box-shadow: var(--shadow-md);
+  transform: none;
+}
+
+.button-link,
+.hero-btn,
+.theme-toggle-btn,
+.menu-toggle,
+button {
+  box-shadow: none;
+}
+
+.button-link,
+.hero-btn {
+  min-height: 2.75rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+
+.button-link:hover,
+.button-link:focus-visible,
+.hero-btn:hover,
+.hero-btn:focus-visible,
+.theme-toggle-btn:hover,
+.menu-toggle:hover {
+  transform: none;
+}
+
+.button-link--secondary,
+.hero-btn--secondary {
+  background: var(--panel-strong);
+  border-color: var(--border);
+  color: var(--text-primary);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+.button-link--secondary:hover,
+.hero-btn--secondary:hover {
+  background: var(--bg-deep);
+  border-color: #64748b;
+  color: var(--text-primary);
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+  box-shadow: none;
+}
+
+input[type="text"],
+input[type="search"],
+select,
+.search-input {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  color: var(--text-primary);
+}
+
+input[type="text"]:focus,
+input[type="search"]:focus,
+select:focus,
+.search-input:focus {
+  border-color: var(--brand);
+  box-shadow: none;
+}
+
+.home-page-stack {
+  gap: 2.5rem;
+}
+
+.home-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(16rem, 0.8fr);
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 0;
+  padding: clamp(2rem, 5vw, 3.5rem);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  background: var(--panel);
+  box-shadow: none;
+}
+
+.home-hero__content {
+  max-width: 42rem;
+}
+
+.home-hero__title {
+  margin-bottom: 1rem;
+  color: var(--text-primary);
+  font-size: clamp(2.2rem, 4.5vw, 3.5rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.08;
+}
+
+.home-hero__subtitle {
+  max-width: 39rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.home-hero__actions {
+  gap: 0.75rem;
+  margin-bottom: 1.75rem;
+}
+
+.hero-btn--primary {
+  background: var(--brand-strong);
+  border: 1px solid var(--brand-strong);
+  color: #ffffff;
+}
+
+.hero-btn--primary:hover {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: #ffffff;
+  box-shadow: none;
+}
+
+.home-hero__stats {
+  gap: 1.75rem;
+  padding-top: 1.25rem;
+  border-top-color: var(--border);
+}
+
+.hero-stat-num {
+  color: var(--text-primary);
+  font-size: 1.2rem;
+  font-weight: 650;
+}
+
+.hero-stat-label {
+  color: var(--text-muted);
+}
+
+.home-hero__preview {
+  padding: 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--bg-deep);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: none;
+}
+
+.hero-progression-card {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.hero-step-circle {
+  background: var(--panel-strong);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  box-shadow: none;
+}
+
+.hero-step-pill {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  box-shadow: none;
+}
+
+.home-section-header {
+  align-items: end;
+}
+
+.home-section-title {
+  font-size: clamp(1.45rem, 2.5vw, 1.8rem);
+  font-weight: 650;
+}
+
+.home-section-subtitle {
+  color: var(--text-secondary);
+}
+
+.home-career-card {
+  padding: 1.25rem;
+}
+
+.home-career-card__icon-box {
+  background: var(--brand-surface);
+  border: 1px solid var(--brand-border);
+  color: var(--brand);
+}
+
+.career-tag,
+.metadata-row span,
+.chip-list li {
+  border-radius: 0.4rem;
+  box-shadow: none;
+}
+
+.site-footer {
+  margin-top: 1rem;
+  border-top: 1px solid var(--border);
+  background: var(--panel);
+}
+
+.site-footer__inner {
+  max-width: 76rem;
+}
+
+.site-footer__logo {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.site-footer__group h2 {
+  font-weight: 600;
+}
+
+.site-footer__bottom {
+  border-top-color: var(--border);
+  color: var(--text-muted);
+}
+
+.team-social a,
+.social-links a {
+  border-radius: 0.65rem;
+}
+
+[data-theme="light"] body {
+  color: var(--text-primary);
+}
+
+[data-theme="light"] .site-nav-shell {
+  background: var(--bg-base);
+  border-bottom-color: var(--border);
+  box-shadow: none;
+}
+
+[data-theme="light"] .brand-mark,
+[data-theme="light"] .nav-link {
+  color: var(--text-secondary);
+}
+
+[data-theme="light"] .nav-link:hover,
+[data-theme="light"] .nav-link:focus-visible,
+[data-theme="light"] .nav-link.is-active {
+  color: var(--text-primary);
+  background: var(--panel-strong);
+}
+
+[data-theme="light"] .glass-card,
+[data-theme="light"] .career-card,
+[data-theme="light"] .catalog-card,
+[data-theme="light"] .cert-card,
+[data-theme="light"] .certification-card,
+[data-theme="light"] .news-card,
+[data-theme="light"] .video-card,
+[data-theme="light"] .quiz-card,
+[data-theme="light"] .match-card,
+[data-theme="light"] .roadmap-card,
+[data-theme="light"] .roadmap-catalog-card,
+[data-theme="light"] .job-card,
+[data-theme="light"] .phase-card,
+[data-theme="light"] .portfolio-project-card,
+[data-theme="light"] .career-info-card,
+[data-theme="light"] .career-detail-card,
+[data-theme="light"] .career-progression-card,
+[data-theme="light"] .cert-recommendation-card,
+[data-theme="light"] .video-recommendation-card,
+[data-theme="light"] .mission-slider-card,
+[data-theme="light"] .step-card,
+[data-theme="light"] .sidebar-card,
+[data-theme="light"] .lang-card,
+[data-theme="light"] .detail-card,
+[data-theme="light"] .home-hero-card,
+[data-theme="light"] .stat-item,
+[data-theme="light"] .career-detail__card {
+  background: var(--panel) !important;
+  border-color: var(--border) !important;
+  box-shadow: var(--shadow-sm) !important;
+}
+
+[data-theme="light"] .glass-card:hover,
+[data-theme="light"] .career-card:hover,
+[data-theme="light"] .catalog-card:hover,
+[data-theme="light"] .cert-card:hover,
+[data-theme="light"] .certification-card:hover,
+[data-theme="light"] .news-card:hover,
+[data-theme="light"] .video-card:hover,
+[data-theme="light"] .quiz-card:hover,
+[data-theme="light"] .match-card:hover,
+[data-theme="light"] .roadmap-card:hover,
+[data-theme="light"] .roadmap-catalog-card:hover,
+[data-theme="light"] .job-card:hover,
+[data-theme="light"] .phase-card:hover,
+[data-theme="light"] .portfolio-project-card:hover,
+[data-theme="light"] .career-info-card:hover,
+[data-theme="light"] .career-detail-card:hover,
+[data-theme="light"] .career-progression-card:hover,
+[data-theme="light"] .cert-recommendation-card:hover,
+[data-theme="light"] .video-recommendation-card:hover,
+[data-theme="light"] .mission-slider-card:hover,
+[data-theme="light"] .step-card:hover,
+[data-theme="light"] .sidebar-card:hover {
+  border-color: #94a3b8 !important;
+  box-shadow: var(--shadow-md) !important;
+  transform: none !important;
+}
+
+[data-theme="light"] .home-hero {
+  background: var(--panel) !important;
+  border-color: var(--border) !important;
+  box-shadow: none !important;
+}
+
+[data-theme="light"] .home-hero__title,
+[data-theme="light"] .home-hero__stats .hero-stat-num {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="light"] .home-hero__subtitle,
+[data-theme="light"] .home-hero__stats .hero-stat-label {
+  color: var(--text-secondary) !important;
+}
+
+[data-theme="light"] .home-hero__preview {
+  background: var(--bg-deep);
+  border-color: var(--border);
+}
+
+[data-theme="light"] .hero-step-pill {
+  background: var(--panel);
+  border-color: var(--border);
+  color: var(--text-primary) !important;
+}
+
+[data-theme="light"] input[type="text"],
+[data-theme="light"] input[type="search"],
+[data-theme="light"] select,
+[data-theme="light"] .search-input {
+  background: var(--panel);
+  border-color: var(--border);
+  color: var(--text-primary);
+}
+
+[data-theme="light"] .site-footer {
+  background: var(--panel);
+}
+
+@media (max-width: 720px) {
+  .container {
+    padding-top: 1.25rem;
+  }
+
+  .home-hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

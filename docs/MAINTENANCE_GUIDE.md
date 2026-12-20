@@ -12,6 +12,12 @@ Add a provider entry to `certificationProviders` so its site and presentation ar
 
 Use IDs from `careersData.js` and `roadmapsData.js` in `recommendedCareerPaths`. Add a compatibility alias to `careerIdAliases` only when older IDs still need support. Keep the 11 active roadmap records route-compatible. Do not put credential arrays in career or roadmap components.
 
+## Styles and themes
+
+Add route-specific rules under `src/styles/pages/` and reusable foundations or component rules under `src/styles/shared/`. `src/styles/index.css` imports these files in cascade-sensitive order; place new imports where they should take effect rather than sorting them alphabetically. Follow the existing BEM-style class naming and reuse shared color, spacing, and surface tokens where practical. The CSS remains global, so keep selector names aligned with the JSX class names.
+
+Theme variables and the light canvas background (`rgb(232, 240, 249)`) are defined in `src/styles/shared/theme.css`. Use the existing `--bg-*`, `--text-*`, `--brand-*`, and semantic tokens instead of adding theme-specific literals when a token already fits.
+
 ## Validation
 
 From the project root:

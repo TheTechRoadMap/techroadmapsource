@@ -1,0 +1,108 @@
+
+.certification-detail-page {
+  display: grid;
+  gap: 1.25rem;
+  max-width: 62rem;
+  margin: 0 auto;
+}
+
+.certification-detail-page > .back-link {
+  justify-self: start;
+}
+
+.certification-detail-header,
+.certification-detail-section {
+  padding: clamp(1.1rem, 3vw, 2rem);
+}
+
+.certification-detail-header h1 {
+  margin: 0.35rem 0 0.75rem;
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: clamp(1.8rem, 5vw, 2.8rem);
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.certification-detail-header > p {
+  max-width: 52rem;
+  color: var(--text-secondary);
+}
+
+.certification-detail-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0 1.25rem;
+}
+
+.certification-detail-provider-link {
+  width: fit-content;
+}
+
+.certification-detail-provider-note,
+.certification-detail-review-note {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.certification-detail-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(15rem, 1fr);
+  gap: 1.25rem;
+}
+
+.certification-detail-section h2 {
+  margin: 0 0 1rem;
+  color: var(--text-primary);
+  font-size: 1.2rem;
+}
+
+.certification-detail-section h3 {
+  margin: 1.5rem 0 0.7rem;
+  color: var(--text-primary);
+  font-size: 1rem;
+}
+
+.certification-detail-facts {
+  display: grid;
+  gap: 0.8rem;
+  margin: 0;
+}
+
+.certification-detail-facts > div {
+  display: grid;
+  grid-template-columns: minmax(8rem, 0.7fr) minmax(0, 1.3fr);
+  gap: 0.75rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+.certification-detail-facts dt {
+  color: var(--text-muted);
+}
+
+.certification-detail-facts dd {
+  margin: 0;
+  color: var(--text-primary);
+  overflow-wrap: anywhere;
+}
+
+.certification-detail-skills,
+.certification-detail-roadmaps {
+  display: grid;
+  gap: 0.55rem;
+  margin: 0;
+  padding-left: 1.2rem;
+  color: var(--text-secondary);
+}
+
+.certification-detail-roadmaps a,
+.certification-detail-section > a {
+  color: var(--brand-soft);
+  text-underline-offset: 0.2rem;
+}
+
+.certification-detail-review-note {
+  margin: 0;
+}

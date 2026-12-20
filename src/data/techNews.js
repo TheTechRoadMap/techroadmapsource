@@ -1,12 +1,21 @@
 import { isSafeHttpsUrl } from '../utils/contentUtils.js';
 
+const aiNewsImage = new URL('../assets/Images/news/ai-news.jpg', import.meta.url).href;
+const cybersecurityNewsImage = new URL('../assets/Images/news/cybersecurity.jpg', import.meta.url).href;
+const softwareNewsImage = new URL('../assets/Images/news/software.jpg', import.meta.url).href;
 const HACKER_NEWS_API = 'https://hacker-news.firebaseio.com/v0';
-const NEWS_CACHE_KEY = 'tech-roadmap:live-news:v1';
-const NEWS_CACHE_VERSION = 1;
+const RSS_TO_JSON_API = 'https://api.rss2json.com/v1/api.json';
+const NEWS_CACHE_KEY = 'tech-roadmap:live-news:v2';
+const NEWS_CACHE_VERSION = 2;
 const NEWS_CACHE_TTL_MS = 15 * 60 * 1000;
 const NEWS_REQUEST_TIMEOUT_MS = 8000;
 const LIVE_STORY_COUNT = 12;
 const STORY_CANDIDATE_COUNT = 30;
+const SOUTH_AFRICAN_STORY_LIMIT = Math.ceil(LIVE_STORY_COUNT / 2);
+const SOUTH_AFRICAN_FEEDS = [
+  { publisher: 'TechCentral', url: 'https://techcentral.co.za/feed/' },
+  { publisher: 'ITWeb', url: 'https://www.itweb.co.za/rss' },
+];
 
 export const NEWS_REFRESH_INTERVAL_MS = NEWS_CACHE_TTL_MS;
 
@@ -17,7 +26,7 @@ export const SAMPLE_TECH_NEWS = [
     id: 'google-symptom-ai',
     title: 'Google Research explores a conversational AI agent for symptom assessment',
     summary: 'SymptomAI investigates how conversational systems can support everyday symptom assessment with responsible AI safeguards.',
-    imageUrl: 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: aiNewsImage,
     articleUrl:
       'https://research.google/blog/symptomai-towards-a-conversational-ai-agent-for-everyday-symptom-assessment/',
     source: 'Google Research',
@@ -52,7 +61,7 @@ export const SAMPLE_TECH_NEWS = [
     id: 'vscode-prompt-tuning',
     title: 'How prompt tuning improved agent efficiency in VS Code',
     summary: 'The VS Code team shares results from an experiment designed to reduce unnecessary exploration, tool calls, and latency.',
-    imageUrl: 'https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: softwareNewsImage,
     articleUrl:
       'https://code.visualstudio.com/blogs/2026/07/06/optimizing-vscode-coding-harness-model-providers/',
     source: 'Visual Studio Code',
@@ -64,7 +73,7 @@ export const SAMPLE_TECH_NEWS = [
     id: 'apache-magpie',
     title: 'Apache Magpie becomes a top-level open-source project',
     summary: 'The Apache Software Foundation introduces platform infrastructure for agent-assisted repository maintenance.',
-    imageUrl: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: softwareNewsImage,
     articleUrl: 'https://news.apache.org/foundation/entry/the-apache-software-foundation-announces-new-top-level-project-5',
     source: 'Apache Software Foundation',
     category: 'Software Development',
@@ -75,13 +84,24 @@ export const SAMPLE_TECH_NEWS = [
     id: 'turla-sanctions',
     title: 'France sanctions the Turla cyberespionage unit',
     summary: 'New sanctions target people and entities connected to offensive cyber operations against European organisations.',
-    imageUrl: 'https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: cybersecurityNewsImage,
     articleUrl:
       'https://www.lemonde.fr/en/pixels/article/2026/07/13/france-sanctions-russian-elite-cyberespionage-unit-turla_6755432_13.html',
     source: 'Le Monde',
     category: 'Cybersecurity',
     publishedAt: '2026-07-13',
     readingTime: '4 min',
+  },
+  {
+    id: 'transnet-malware-incident',
+    title: 'Malware disrupts five Transnet container terminals',
+    summary: 'Malware detected at Transnet Port Terminals led the operator to take its Navis terminal operating system offline.',
+    imageUrl: cybersecurityNewsImage,
+    articleUrl: 'https://techcentral.co.za/malware-disrupts-transnet-container-terminals/289153/',
+    source: 'TechCentral',
+    category: 'Cybersecurity',
+    region: 'South Africa',
+    publishedAt: '2026-12-07',
   },
   {
     id: 'ai-certification-careers',
@@ -120,9 +140,9 @@ export const newsCategories = [
 ];
 
 const categoryImages = {
-  'Artificial Intelligence': 'https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80',
-  Cybersecurity: 'https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=1200&q=80',
-  'Software Development': 'https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1200&q=80',
+  'Artificial Intelligence': aiNewsImage,
+  Cybersecurity: cybersecurityNewsImage,
+  'Software Development': softwareNewsImage,
   'Cloud Computing': 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80',
   'Data Science': 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80',
   'Mobile Development': 'https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1200&q=80',
@@ -147,8 +167,8 @@ function cleanTitle(value) {
 export function categorizeTechStory(title, url = '') {
   const text = `${title} ${url}`.toLowerCase();
   const categoryRules = [
+    ['Cybersecurity', /\b(security|cyber|vulnerability|malware|ransomware|breach|encryption|privacy|exploit|phishing|attack|threat|scam|cybercrime|trojan|spyware|botnet|ddos|hacked|compromised|data leak)\b/],
     ['Artificial Intelligence', /\b(ai|llm|language model|machine learning|openai|anthropic|gemini|neural|inference)\b/],
-    ['Cybersecurity', /\b(security|cyber|vulnerability|malware|ransomware|breach|encryption|privacy|exploit)\b/],
     ['Cloud Computing', /\b(cloud|aws|azure|gcp|kubernetes|docker|serverless|devops|terraform|infrastructure)\b/],
     ['Data Science', /\b(data|database|sql|analytics|dataset|postgres|spark|warehouse)\b/],
     ['Mobile Development', /\b(android|ios|mobile|iphone|swift|kotlin|flutter|react native)\b/],
@@ -206,6 +226,37 @@ export function mapHackerNewsStory(story) {
     category,
     publishedAt: publishedAt.toISOString(),
     readingTime: `${score} HN points`,
+  };
+}
+
+export function mapSouthAfricanNewsItem(item, publisher) {
+  const title = cleanTitle(item?.title);
+  const articleUrl = item?.link;
+  const publishedAt = new Date(item?.pubDate);
+  const summary = cleanTitle(item?.description || item?.content);
+
+  if (!title || !isSafeHttpsUrl(articleUrl) || Number.isNaN(publishedAt.getTime())) {
+    return null;
+  }
+
+  const category = categorizeTechStory(`${title} ${summary}`, articleUrl);
+  const enclosure = Array.isArray(item?.enclosure) ? item.enclosure[0]?.link : item?.enclosure?.link;
+  const thumbnail = item?.thumbnail || enclosure || '';
+  const descriptionImage = String(item?.description ?? '').match(/<img[^>]+src=["']([^"']+)["']/i)?.[1];
+  const imageUrl = ['Cybersecurity', 'Artificial Intelligence', 'Software Development'].includes(category)
+    ? categoryImages[category]
+    : [thumbnail, descriptionImage].find(isSafeHttpsUrl) ?? categoryImages[category];
+
+  return {
+    id: `za-${encodeURIComponent(articleUrl)}`,
+    title,
+    summary: summary || `Read the latest South African technology coverage from ${publisher}.`,
+    imageUrl,
+    articleUrl,
+    source: publisher,
+    category,
+    region: 'South Africa',
+    publishedAt: publishedAt.toISOString(),
   };
 }
 
@@ -300,6 +351,7 @@ async function fetchLiveStories(fetchImpl, storyLimit = LIVE_STORY_COUNT) {
     .filter((result) => result.status === 'fulfilled')
     .map((result) => mapHackerNewsStory(result.value))
     .filter(Boolean)
+    .sort((left, right) => Number(right.category === 'Cybersecurity') - Number(left.category === 'Cybersecurity'))
     .slice(0, storyLimit);
 
   if (!items.length) {
@@ -307,6 +359,61 @@ async function fetchLiveStories(fetchImpl, storyLimit = LIVE_STORY_COUNT) {
   }
 
   return items;
+}
+
+async function fetchSouthAfricanStories(fetchImpl) {
+  if (typeof fetchImpl !== 'function') {
+    throw new Error('Fetch is unavailable');
+  }
+
+  const feeds = await Promise.allSettled(
+    SOUTH_AFRICAN_FEEDS.map(async ({ publisher, url }) => {
+      const requestUrl = `${RSS_TO_JSON_API}?${new URLSearchParams({ rss_url: url })}`;
+      const response = await requestJson(requestUrl, fetchImpl);
+      if (response?.status !== 'ok' || !Array.isArray(response.items)) {
+        throw new Error(`The ${publisher} news response was invalid`);
+      }
+      return response.items.map((item) => mapSouthAfricanNewsItem(item, publisher)).filter(Boolean);
+    }),
+  );
+  const items = feeds
+    .filter((result) => result.status === 'fulfilled')
+    .flatMap((result) => result.value)
+    .sort((left, right) => {
+      const securityPriority = Number(right.category === 'Cybersecurity') - Number(left.category === 'Cybersecurity');
+      return securityPriority || new Date(right.publishedAt) - new Date(left.publishedAt);
+    })
+    .slice(0, SOUTH_AFRICAN_STORY_LIMIT);
+
+  if (!items.length) {
+    throw new Error('The South African feeds contained no valid stories');
+  }
+
+  return items;
+}
+
+async function fetchCombinedStories(fetchImpl, storyLimit) {
+  const [globalResult, southAfricanResult] = await Promise.allSettled([
+    fetchLiveStories(fetchImpl, storyLimit),
+    fetchSouthAfricanStories(fetchImpl),
+  ]);
+  const globalItems = globalResult.status === 'fulfilled' ? globalResult.value : [];
+  const southAfricanItems = southAfricanResult.status === 'fulfilled' ? southAfricanResult.value : [];
+  const seenUrls = new Set();
+  const items = [...southAfricanItems, ...globalItems].filter((item) => {
+    const normalizedUrl = item.articleUrl.split('#')[0].replace(/\/+$/, '');
+    if (seenUrls.has(normalizedUrl)) {
+      return false;
+    }
+    seenUrls.add(normalizedUrl);
+    return true;
+  });
+
+  if (!items.length) {
+    throw new Error('No live news sources returned valid stories');
+  }
+
+  return items.slice(0, storyLimit);
 }
 
 export async function loadTechNews(options = {}) {
@@ -328,7 +435,7 @@ export async function loadTechNews(options = {}) {
   }
 
   try {
-    const items = await fetchLiveStories(fetchImpl, storyLimit);
+    const items = await fetchCombinedStories(fetchImpl, storyLimit);
     writeNewsCache(storage, items, now);
     return {
       items,

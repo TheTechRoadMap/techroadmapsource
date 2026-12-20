@@ -8,6 +8,12 @@ The application is a Vite-built React single-page application. `src/main.jsx` mo
 
 The policy pages and pre-launch review points are documented in [Legal notices](./LEGAL_NOTICES.md).
 
+## Styling
+
+`src/styles/index.css` is the stylesheet entry point and imports the CSS files in cascade-sensitive order. Shared foundations, theme tokens, typography, and reusable component styles live in `src/styles/shared/`; page-specific styles live in `src/styles/pages/`. The styles remain global CSS, so existing class names are preserved rather than converted to CSS Modules.
+
+The theme toggle sets `data-theme` on the document root. Dark and light theme tokens are defined in `src/styles/shared/theme.css`; the light canvas background is `rgb(232, 240, 249)`.
+
 ## Data and shared components
 
 - Career profiles and career-to-roadmap associations: `src/data/careersData.js`.
@@ -25,7 +31,7 @@ Browser `localStorage` stores the selected theme, roadmap completion state, comp
 
 ## External services and links
 
-The news data layer (`src/data/techNews.js`) fetches stories from the public Hacker News Firebase API and has local/fallback content. The site also loads fonts from Google Fonts and news images from Unsplash. Certification, learning, video, and roadmap resource links navigate to external provider or resource sites; they are not proxied by the application.
+The news data layer (`src/data/techNews.js`) combines stories from the public Hacker News Firebase API with South African TechCentral and ITWeb RSS feeds, parsed through RSS2JSON. South African cybersecurity coverage is prioritized, and curated local/global fallback content is available when live sources cannot be reached. The site also loads fonts from Google Fonts and news images from Unsplash. Certification, learning, video, and roadmap resource links navigate to external provider or resource sites; they are not proxied by the application.
 
 ## Tooling
 

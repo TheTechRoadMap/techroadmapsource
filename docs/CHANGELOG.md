@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-03 — Stylesheet organization and light canvas
+
+- Split the stylesheet into ordered shared and page-specific CSS files while preserving the existing global class names and cascade.
+- Updated the light-mode page canvas to `rgb(232, 240, 249)`.
+- Documented stylesheet structure and maintenance conventions.
+
 ## 2026-11-28 — Shared visual refinement
 
 - Refined shared card, navigation, control, and homepage styling while retaining the established dark and light color palettes.

@@ -1,0 +1,246 @@
+
+.category-icon,
+.member-avatar,
+.social-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.category-icon {
+  margin-right: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.member-avatar {
+  font-size: 1.25rem;
+}
+
+.social-icon {
+  min-width: 1.2rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.member-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.role-tag--blue {
+  background: rgba(96, 165, 250, 0.14);
+  color: #bfdbfe;
+}
+
+.role-tag--green {
+  background: rgba(74, 222, 128, 0.14);
+  color: #bbf7d0;
+}
+
+.text-link,
+.content-list a,
+.back-link,
+.team-social a,
+.social-links a {
+  color: var(--brand);
+  text-decoration: none;
+}
+
+.text-link:hover,
+.text-link:focus-visible,
+.content-list a:hover,
+.content-list a:focus-visible,
+.back-link:hover,
+.back-link:focus-visible,
+.team-social a:hover,
+.team-social a:focus-visible,
+.social-links a:hover,
+.social-links a:focus-visible {
+  color: var(--brand-soft);
+  outline: none;
+}
+
+.info-section h2,
+.guide-section h2,
+.stats-section h2,
+.mission h2,
+.team-card h2,
+.contact-card h2,
+.section-title {
+  margin: 0 0 1rem;
+  font-size: 1.45rem;
+  font-weight: 700;
+}
+
+.info-section p,
+.guide-section p,
+.mission p,
+.contact-card p,
+.contact-list,
+.section-copy {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+.section-title {
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+  color: #dbeafe;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.stat-number {
+  margin: 0 0 0.25rem;
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.stat-number.blue {
+  color: var(--brand);
+}
+
+.stat-number.green {
+  color: var(--success);
+}
+
+.stat-label {
+  color: var(--text-secondary);
+}
+
+.content-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.content-list li {
+  color: var(--text-secondary);
+}
+
+.content-list li::before {
+  content: '';
+  display: inline-block;
+  width: 0.45rem;
+  height: 0.45rem;
+  margin-right: 0.75rem;
+  border-radius: 999px;
+  background: rgba(96, 165, 250, 0.9);
+  vertical-align: middle;
+  transform: translateY(-1px);
+}
+
+.back-link-container {
+  text-align: center;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.72rem 1rem;
+  border-radius: 0.7rem;
+  border: 1px solid rgba(96, 165, 250, 0.22);
+  background: rgba(96, 165, 250, 0.08);
+}
+
+.team-grid,
+.jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.team-member,
+.job-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  padding: 1.25rem;
+  border-radius: 0.75rem;
+  background: rgba(15, 23, 42, 0.52);
+  border: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.team-member h3,
+.job-card__title {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.team-member p {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+.member-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.75rem;
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+}
+
+.member-badge--blue {
+  background: rgba(96, 165, 250, 0.15);
+  color: #bfdbfe;
+}
+
+.member-badge--green {
+  background: rgba(74, 222, 128, 0.15);
+  color: #bbf7d0;
+}
+
+.team-social,
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.team-social a,
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 0.7rem;
+  border: 1px solid rgba(96, 165, 250, 0.18);
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.55);
+}
+
+.social-links a span {
+  font-size: 0.92rem;
+}
+
+.contact-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.contact-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.contact-label {
+  color: var(--text-muted);
+  min-width: 3rem;
+}

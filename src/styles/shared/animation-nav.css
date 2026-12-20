@@ -1,0 +1,156 @@
+
+
+/* ==========================================================================
+   DESIGN SYSTEM POLISH — Page Loading / Focus / Accessibility
+   ========================================================================== */
+
+/* Page loading state spinner */
+.page-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  color: var(--text-muted);
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  letter-spacing: 0.04em;
+}
+
+.page-loading::before {
+  content: '';
+  display: inline-block;
+  width: 1.5rem;
+  height: 1.5rem;
+  margin-right: 0.75rem;
+  border: 2px solid var(--border);
+  border-top-color: var(--brand);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Desktop nav active state: subtle brand underline for clarity */
+@media (min-width: 721px) {
+  .nav-link.is-active {
+    border-bottom-color: var(--brand);
+  }
+}
+
+/* Ensure all interactive focus rings are consistent */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--brand);
+  outline-offset: 2px;
+}
+
+/* Light mode: fix home career card link color */
+[data-theme="light"] .home-section-link,
+[data-theme="light"] .home-career-card__link {
+  color: var(--brand) !important;
+}
+
+[data-theme="light"] .home-section-link:hover,
+[data-theme="light"] .home-career-card__link:hover {
+  color: var(--brand-strong) !important;
+}
+
+/* Final light-mode contrast audit. Keep image-overlay content white; convert
+   content rendered on light panels to the shared readable text colors. */
+[data-theme="light"] .section-header-block h2,
+[data-theme="light"] .cert-rec-title,
+[data-theme="light"] .video-title,
+[data-theme="light"] .career-explorer-header h1,
+[data-theme="light"] .career-card__title,
+[data-theme="light"] .career-detail-title,
+[data-theme="light"] .career-info-card__header h3,
+[data-theme="light"] .career-detail-card h2,
+[data-theme="light"] .career-detail-card h3,
+[data-theme="light"] .roadmap-detail__title,
+[data-theme="light"] .roadmap-progress-percentage,
+[data-theme="light"] .step-card__title,
+[data-theme="light"] .current-step-title,
+[data-theme="light"] .related-block-title,
+[data-theme="light"] .related-cert-name,
+[data-theme="light"] .resource-title,
+[data-theme="light"] .news-card__body h3 {
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .career-card__blurb,
+[data-theme="light"] .career-detail-summary,
+[data-theme="light"] .salary-tiers p,
+[data-theme="light"] .what-they-do-desc,
+[data-theme="light"] .responsibility-list li,
+[data-theme="light"] .roadmap-detail__subtitle,
+[data-theme="light"] .step-card__desc,
+[data-theme="light"] .current-step-sub,
+[data-theme="light"] .resource-desc,
+[data-theme="light"] .news-card__body p {
+  color: #334155 !important;
+}
+
+[data-theme="light"] .career-meta-pill,
+[data-theme="light"] .env-pill,
+[data-theme="light"] .tech-pill,
+[data-theme="light"] .resource-type-badge,
+[data-theme="light"] .career-action-btn,
+[data-theme="light"] .career-search-input {
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .career-detail-header__actions .hero-btn--secondary,
+[data-theme="light"] .career-action-btn {
+  background: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+}
+
+[data-theme="light"] .career-detail-header__actions .hero-btn--secondary:hover,
+[data-theme="light"] .career-action-btn:hover {
+  background: #e2e8f0 !important;
+  border-color: #2563eb !important;
+  color: #1d4ed8 !important;
+}
+
+[data-theme="light"] .resource-type-badge {
+  background: #f1f5f9 !important;
+  border: 1px solid #cbd5e1;
+}
+
+[data-theme="light"] .roadmap-progress-label,
+[data-theme="light"] .sidebar-eyebrow,
+[data-theme="light"] .step-number-text,
+[data-theme="light"] .cert-provider-name,
+[data-theme="light"] .video-channel,
+[data-theme="light"] .cert-duration {
+  color: #64748b !important;
+}
+
+[data-theme="light"] .career-category-badge,
+[data-theme="light"] .career-tag--category,
+[data-theme="light"] .roadmap-tag--category {
+  color: #1d4ed8 !important;
+}
+
+[data-theme="light"] .hero-stat-num {
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .hero-stat-label {
+  color: #475569 !important;
+}
+
+/* Final navigation, news, and roadmap layout rules */
+.news-heading-row {
+  align-items: flex-start;
+  text-align: left;
+}
+
+.news-heading-row > div:first-child {
+  text-align: left;
+}

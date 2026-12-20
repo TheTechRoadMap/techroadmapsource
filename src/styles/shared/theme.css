@@ -1,0 +1,499 @@
+
+html[data-theme="light"] {
+  background: rgb(232, 240, 249);
+  color: #0f172a;
+}
+
+[data-theme="light"] {
+  --bg-base: rgb(232, 240, 249);
+  --bg-deep: #f1f5f9;
+  --panel: #ffffff;
+  --panel-soft: #f8fafc;
+  --panel-strong: #f1f5f9;
+  --border: rgba(203, 213, 225, 0.8);
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  --brand: #2563eb;
+  --brand-soft: #1d4ed8;
+  --brand-strong: #1e40af;
+  --brand-surface: rgba(37, 99, 235, 0.1);
+  --brand-border: rgba(37, 99, 235, 0.25);
+  --accent-surface: rgba(37, 99, 235, 0.1);
+  --accent-border: rgba(37, 99, 235, 0.25);
+  --success: #16a34a;
+  --success-soft: rgba(22, 163, 74, 0.1);
+  --warning: #d97706;
+  --warning-soft: rgba(217, 119, 6, 0.1);
+  --error: #dc2626;
+  --error-soft: rgba(220, 38, 38, 0.1);
+  --emerald: #059669;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.1);
+}
+
+[data-theme="light"] body {
+  color: #0f172a;
+}
+
+/* Header Nav in Light Mode */
+[data-theme="light"] .site-nav-shell {
+  background: rgba(255, 255, 255, 0.85);
+  border-bottom-color: rgba(203, 213, 225, 0.7);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+}
+
+[data-theme="light"] .brand-mark {
+  color: #0f172a;
+}
+
+[data-theme="light"] .nav-link {
+  color: #475569;
+}
+
+[data-theme="light"] .nav-link:hover {
+  color: #2563eb;
+  background: rgba(37, 99, 235, 0.06);
+}
+
+[data-theme="light"] .nav-link.is-active {
+  color: #2563eb;
+  background: rgba(37, 99, 235, 0.1);
+}
+
+/* Theme Toggle Button Styling */
+.theme-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 9999px;
+  border: 1px solid var(--border);
+  background: var(--panel-strong);
+  color: var(--text-primary);
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.theme-toggle-btn:hover {
+  border-color: var(--brand);
+  transform: translateY(-1px);
+}
+
+/* Glass Cards & Containers in Light Mode */
+[data-theme="light"] .glass-card,
+[data-theme="light"] .career-card,
+[data-theme="light"] .catalog-card,
+[data-theme="light"] .cert-card,
+[data-theme="light"] .news-card,
+[data-theme="light"] .lang-card,
+[data-theme="light"] .detail-card,
+[data-theme="light"] .home-hero-card,
+[data-theme="light"] .stat-item,
+[data-theme="light"] .career-detail__card {
+  background: #ffffff !important;
+  border-color: rgba(203, 213, 225, 0.8) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04) !important;
+}
+
+[data-theme="light"] .glass-card:hover,
+[data-theme="light"] .career-card:hover,
+[data-theme="light"] .catalog-card:hover,
+[data-theme="light"] .cert-card:hover,
+[data-theme="light"] .news-card:hover {
+  border-color: #2563eb !important;
+  box-shadow: 0 10px 30px rgba(37, 99, 235, 0.12) !important;
+}
+
+[data-theme="light"] .home-hero__title {
+  color: #0f172a;
+}
+
+[data-theme="light"] .home-hero__subtitle {
+  color: #475569;
+}
+
+[data-theme="light"] .provider-logo {
+  background: rgba(148, 163, 184, 0.14);
+  border-color: rgba(148, 163, 184, 0.35);
+  color: var(--brand-soft);
+}
+
+[data-theme="light"] .certification-folder .provider-logo {
+  background: rgba(148, 163, 184, 0.13);
+  border-color: rgba(148, 163, 184, 0.32);
+}
+
+/* Buttons in Light Mode */
+[data-theme="light"] .btn-secondary,
+[data-theme="light"] .career-detail__btn-secondary {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+  color: #1e293b;
+}
+
+[data-theme="light"] .btn-secondary:hover,
+[data-theme="light"] .career-detail__btn-secondary:hover {
+  background: #e2e8f0;
+  border-color: #94a3b8;
+  color: #0f172a;
+}
+
+/* Input & Filters in Light Mode */
+[data-theme="light"] input[type="text"],
+[data-theme="light"] input[type="search"],
+[data-theme="light"] select,
+[data-theme="light"] .search-input {
+  background: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+}
+
+[data-theme="light"] input[type="text"]::placeholder,
+[data-theme="light"] input[type="search"]::placeholder {
+  color: #94a3b8;
+}
+
+[data-theme="light"] .career-pill {
+  background: #f1f5f9;
+  color: #475569;
+  border-color: #cbd5e1;
+}
+
+[data-theme="light"] .career-pill:hover {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+[data-theme="light"] .career-pill.is-active {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
+/* Career Detail Elements in Light Mode */
+[data-theme="light"] .career-detail__header-blurb {
+  color: #334155;
+}
+
+[data-theme="light"] .career-card__title,
+[data-theme="light"] .career-detail__title {
+  color: #0f172a;
+}
+
+[data-theme="light"] .career-card__blurb {
+  color: #475569;
+}
+
+[data-theme="light"] .career-tag {
+  background: #f1f5f9;
+  color: #334155;
+  border-color: #cbd5e1;
+}
+
+[data-theme="light"] .career-tag--category {
+  background: rgba(37, 99, 235, 0.1);
+  color: #1d4ed8;
+}
+
+[data-theme="light"] .career-tag--demand {
+  background: rgba(22, 163, 74, 0.1);
+  color: #15803d;
+}
+
+[data-theme="light"] .career-tag--location {
+  background: rgba(37, 99, 235, 0.1);
+  color: #1d4ed8;
+}
+
+[data-theme="light"] .progression-step {
+  background: #ffffff;
+  border-color: #cbd5e1;
+  color: #0f172a;
+}
+
+[data-theme="light"] .skill-pill--beginner {
+  background: rgba(22, 163, 74, 0.1);
+  color: #15803d;
+  border-color: rgba(22, 163, 74, 0.3);
+}
+
+[data-theme="light"] .skill-pill--intermediate {
+  background: rgba(217, 119, 6, 0.1);
+  color: #b45309;
+  border-color: rgba(217, 119, 6, 0.3);
+}
+
+[data-theme="light"] .skill-pill--advanced {
+  background: rgba(37, 99, 235, 0.12);
+  color: #1d4ed8;
+  border-color: rgba(37, 99, 235, 0.3);
+}
+
+[data-theme="light"] .footer {
+  border-top-color: rgba(203, 213, 225, 0.7);
+  color: #64748b;
+}
+
+/* Headings in Light Mode */
+[data-theme="light"] h1,
+[data-theme="light"] h2,
+[data-theme="light"] h3,
+[data-theme="light"] h4 {
+  color: #0f172a;
+}
+
+
+
+/* ─── COMPREHENSIVE LIGHT MODE OVERRIDES ─────────────────────────────────── */
+
+[data-theme="light"] .home-hero {
+  background: #ffffff !important;
+  border-color: rgba(203, 213, 225, 0.8) !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05) !important;
+}
+
+[data-theme="light"] .home-hero__title {
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .home-hero__subtitle {
+  color: #334155 !important;
+}
+
+[data-theme="light"] .hero-btn--primary {
+  background: #2563eb !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.3) !important;
+}
+
+[data-theme="light"] .hero-btn--secondary {
+  background: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .hero-btn--secondary:hover {
+  background: #e2e8f0 !important;
+  color: #020617 !important;
+}
+
+[data-theme="light"] .hero-stat__value {
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .hero-stat__label {
+  color: #475569 !important;
+}
+
+[data-theme="light"] .home-hero__stats {
+  border-top-color: rgba(203, 213, 225, 0.7) !important;
+}
+
+/* Page Headers & General Typography in Light Mode */
+[data-theme="light"] .page-header,
+[data-theme="light"] .catalog-page-header,
+[data-theme="light"] .career-explorer-header {
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .page-header p,
+[data-theme="light"] .career-explorer-header p,
+[data-theme="light"] .catalog-page-header p {
+  color: #334155 !important;
+}
+
+/* Roadmap Cards & Detail Cards in Light Mode */
+[data-theme="light"] .card,
+[data-theme="light"] .roadmap-card,
+[data-theme="light"] .catalog-card,
+[data-theme="light"] .tech-card,
+[data-theme="light"] .phase-card,
+[data-theme="light"] .quiz-card,
+[data-theme="light"] .about-card,
+[data-theme="light"] .news-card,
+[data-theme="light"] .cert-card,
+[data-theme="light"] .provider-card {
+  background: #ffffff !important;
+  border-color: rgba(203, 213, 225, 0.8) !important;
+  color: #0f172a !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04) !important;
+}
+
+[data-theme="light"] .card p,
+[data-theme="light"] .catalog-card p,
+[data-theme="light"] .tech-card p,
+[data-theme="light"] .phase-card p,
+[data-theme="light"] .quiz-card p,
+[data-theme="light"] .about-card p,
+[data-theme="light"] .news-card p,
+[data-theme="light"] .cert-card p {
+  color: #334155 !important;
+}
+
+/* Badges & Pills in Light Mode */
+[data-theme="light"] .badge,
+[data-theme="light"] .tag,
+[data-theme="light"] .tech-pill,
+[data-theme="light"] .meta-pill {
+  background: #f1f5f9 !important;
+  color: #334155 !important;
+  border-color: #cbd5e1 !important;
+}
+
+/* Navigation Links in Light Mode */
+[data-theme="light"] .nav-link {
+  color: #334155 !important;
+}
+
+[data-theme="light"] .nav-link:hover {
+  color: #2563eb !important;
+  background: rgba(37, 99, 235, 0.08) !important;
+}
+
+[data-theme="light"] .nav-link.is-active {
+  color: #2563eb !important;
+  background: rgba(37, 99, 235, 0.12) !important;
+}
+
+/* Light Mode Back Button / Link Text */
+[data-theme="light"] .back-link,
+[data-theme="light"] .back-to-careers,
+[data-theme="light"] .career-detail__back {
+  color: #2563eb !important;
+}
+
+[data-theme="light"] .back-to-careers:hover {
+  color: #1d4ed8 !important;
+}
+
+/* ─── CAREER DETAIL LIGHT MODE OVERRIDES ────────────────────────────────── */
+
+[data-theme="light"] .career-detail-header {
+  background: #ffffff !important;
+  border: 1px solid rgba(203, 213, 225, 0.8) !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05) !important;
+}
+
+[data-theme="light"] .career-detail-title {
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .career-detail-summary {
+  color: #475569 !important;
+}
+
+[data-theme="light"] .career-category-badge {
+  background: rgba(37, 99, 235, 0.1) !important;
+  color: #1d4ed8 !important;
+  border: 1px solid rgba(37, 99, 235, 0.25) !important;
+}
+
+[data-theme="light"] .career-meta-pill {
+  background: #f1f5f9 !important;
+  border: 1px solid #cbd5e1 !important;
+  color: #334155 !important;
+}
+
+[data-theme="light"] .career-info-card {
+  background: #ffffff !important;
+  border: 1px solid rgba(203, 213, 225, 0.8) !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04) !important;
+}
+
+[data-theme="light"] .career-info-card__header h3 {
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .salary-tiers p {
+  color: #475569 !important;
+}
+
+[data-theme="light"] .salary-tiers strong {
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .env-pill,
+[data-theme="light"] .tech-pill {
+  background: #f1f5f9 !important;
+  border: 1px solid #cbd5e1 !important;
+  color: #334155 !important;
+}
+
+[data-theme="light"] .career-detail-card {
+  background: #ffffff !important;
+  border: 1px solid rgba(203, 213, 225, 0.8) !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04) !important;
+}
+
+[data-theme="light"] .career-detail-card h2,
+[data-theme="light"] .career-detail-card h3 {
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .what-they-do-desc {
+  color: #475569 !important;
+}
+
+[data-theme="light"] .responsibility-list li {
+  color: #334155 !important;
+}
+
+[data-theme="light"] .career-progression-card {
+  background: #ffffff !important;
+  border: 1px solid rgba(203, 213, 225, 0.8) !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04) !important;
+}
+
+[data-theme="light"] .career-progression-card h2 {
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .progression-pill {
+  background: #f1f5f9 !important;
+  color: #1e293b !important;
+  border: 1px solid #cbd5e1 !important;
+}
+
+[data-theme="light"] .progression-arrow {
+  color: #64748b !important;
+}
+
+[data-theme="light"] .cert-recommendation-card,
+[data-theme="light"] .video-recommendation-card {
+  background: #ffffff !important;
+  border: 1px solid rgba(203, 213, 225, 0.8) !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04) !important;
+}
+
+[data-theme="light"] .cert-rec-title,
+[data-theme="light"] .video-title {
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .cert-rec-desc {
+  color: #475569 !important;
+}
+
+[data-theme="light"] .cert-provider-name,
+[data-theme="light"] .video-channel,
+[data-theme="light"] .cert-duration {
+  color: #64748b !important;
+}
+
+[data-theme="light"] .cert-tag {
+  background: #f1f5f9 !important;
+  border: 1px solid #cbd5e1 !important;
+  color: #334155 !important;
+}
+
+[data-theme="light"] .cert-tag--diff {
+  background: rgba(37, 99, 235, 0.08) !important;
+  color: #1d4ed8 !important;
+  border-color: rgba(37, 99, 235, 0.2) !important;
+}
